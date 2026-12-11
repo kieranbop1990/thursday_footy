@@ -327,7 +327,7 @@
       .sort(function (a, b) { return b.count - a.count; }), function (r) { return r.count; });
     var max = rows[0].count;
     rows.forEach(function (r) {
-      var d = row(r, r.quote ? "\u201C" + r.quote + "\u201D" : "", r.count / max, r.count, r.count === 1 ? "dig" : "digs");
+      var d = row(r, r.quote ? "\u201C" + r.quote + "\u201D" : "", r.count / max, r.count, r.count === 1 ? "moan" : "moans");
       d.querySelector("small").className = "quote muted";
       wrap.appendChild(d);
     });

@@ -1172,27 +1172,37 @@
  "skim": {
   "season": "2026",
   "title": "Moaners of the Skim",
-  "about": "The skim: the kitty KG skims off the subs, allegedly funding a Porsche and a Barbados holiday. Ranked by digs at the skim in the chat (Sep to Dec 2026). The accused is not eligible.",
+  "about": "An official inquiry into complaints of overpaying. Every moan about subs, the pot, refunds and where the money goes, counted from the chat (mostly Sep to Dec 2026, plus one older case). The treasurer is not eligible.",
   "rows": [
    {
     "who": "JP",
-    "count": 9,
-    "quote": "SkimLord"
+    "count": 13,
+    "quote": "KG owes me £1.63"
    },
    {
     "who": "Sav",
-    "count": 3,
-    "quote": "There's got to be a grand in this Monzo skim account"
+    "count": 7,
+    "quote": "We had 18 on a £35 pitch"
    },
    {
-    "who": "Lewis J",
-    "count": 1,
-    "quote": "Before we allocate the skim?"
+    "who": "Russell",
+    "count": 2,
+    "quote": "Ah so we only paid double then"
+   },
+   {
+    "who": "Chris F",
+    "count": 2,
+    "quote": "Seems expensive, there was loads of us?"
    },
    {
     "who": "Robbo",
     "count": 1,
-    "quote": "Spends all year moaning about the skim…"
+    "quote": "That pot"
+   },
+   {
+    "who": "Lewis J",
+    "count": 1,
+    "quote": "Robbo's gonna get all the refunds"
    }
   ]
  }
