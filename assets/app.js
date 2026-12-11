@@ -121,7 +121,7 @@
   }
 
   // ---------- render ----------
-  var CLEAR = ["stats", "range", "board", "nights", "results-board", "match-log", "motm-board", "pawns", "skim-board", "skim-about", "court-board", "court-about", "grapes-board", "grapes-about", "awards", "awards-source"];
+  var CLEAR = ["stats", "range", "board", "nights", "results-board", "match-log", "motm-board", "pawns", "skim-board", "skim-about", "court-board", "court-about", "grapes-board", "grapes-about", "awards", "awards-source", "budget", "beach-caption"];
 
   function render(data) {
     var meta = data.meta || {};
@@ -221,11 +221,12 @@
     });
 
     if (soon) {
-      ["results-board", "motm-board", "pawns", "skim-board", "court-board", "grapes-board"].forEach(function (id) { document.getElementById(id).appendChild(comingSoon()); });
+      ["results-board", "motm-board", "pawns", "skim-board", "court-board", "grapes-board", "budget"].forEach(function (id) { document.getElementById(id).appendChild(comingSoon()); });
     } else {
       renderResults(data, played, nameOf);
       renderMotm(played, byId);
       renderPawns(played, nameOf);
+      renderBudget(data, played, nights);
       renderCases(data.skim, "skim-board", "skim-about", "court-board", "court-about", "grapes-board", "grapes-about", "No complaints filed", "The skim stands unchallenged this season.");
       renderCases(data.brownnose, "court-board", "court-about", "grapes-board", "grapes-about", "The court is empty", "Nobody has sucked up yet this season.");
       renderCases(data.sourgrapes, "grapes-board", "grapes-about", "No sour grapes", "Everyone is suspiciously happy this season.");
@@ -340,6 +341,54 @@
       grid.appendChild(c);
     });
     wrap.appendChild(grid);
+  }
+
+  function money(x) { return "£" + x.toFixed(2); }
+
+  function renderBudget(data, played, nights) {
+    var wrap = document.getElementById("budget");
+    var per = (data.meta && data.meta.skim_per_player) || 0.5;
+    var heads = played.reduce(function (s, n) {
+      var known = (n.attendees || []).length + (n.guests || []).length;
+      return s + (n.partial && n.headcount ? n.headcount : known);
+    }, 0);
+    var take = heads * per;
+    var avg = played.length ? heads / played.length : 0;
+    var possible = nights.filter(function (n) { return n.status !== "cancelled"; }).length;
+    var estimate = possible * avg * per;
+
+    document.getElementById("beach-caption").textContent =
+      "Artist's impression: the treasurer's Christmas, funded entirely by your 50ps.";
+
+    var tiles = el("div", "pawn-summary");
+    [[money(take), "skimmed on the record (" + heads + " heads × " + (per * 100) + "p)"],
+     [money(estimate), "estimated full season, if the lost weeks looked the same"],
+     [money(avg * per), "average take per Thursday"]].forEach(function (t) {
+      var d = el("div", "mini");
+      d.appendChild(el("b", null, t[0]));
+      d.appendChild(el("span", null, t[1]));
+      tiles.appendChild(d);
+    });
+    wrap.appendChild(tiles);
+
+    var sp = (data.budget && data.budget.spending) || [];
+    if (sp.length) {
+      wrap.appendChild(el("h3", null, "Where the money went (estimated season)"));
+      var list = el("ul", "log ledger");
+      sp.forEach(function (x) {
+        var li = el("li");
+        li.appendChild(el("span", null, x.item));
+        li.appendChild(el("span"));
+        li.appendChild(el("b", null, money(estimate * x.share)));
+        list.appendChild(li);
+      });
+      var tot = el("li", "total");
+      tot.appendChild(el("span", null, "Remaining for pitch hire"));
+      tot.appendChild(el("span"));
+      tot.appendChild(el("b", null, money(0)));
+      list.appendChild(tot);
+      wrap.appendChild(list);
+    }
   }
 
   function renderAwards(data) {

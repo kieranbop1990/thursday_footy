@@ -17,7 +17,8 @@
     "start": "2027-01-01",
     "end": "2027-12-31"
    }
-  ]
+  ],
+  "skim_per_player": 0.5
  },
  "players": [
   {
@@ -1033,7 +1034,8 @@
     "rich",
     "sav"
    ],
-   "note": "Teams were posted as a photo. 14 played; only 5 are known."
+   "note": "Teams were posted as a photo. 14 played; only 5 are known.",
+   "headcount": 14
   },
   {
    "date": "2026-12-10",
@@ -1359,6 +1361,30 @@
     "quotes": [
      "Fed up of people making up +1s to make it look like they've got mates 🙄"
     ]
+   }
+  ]
+ },
+ "budget": {
+  "spending": [
+   {
+    "item": "Return flights to Barbados (Christmas, obviously)",
+    "share": 0.45
+   },
+   {
+    "item": "Sandals resort, all-inclusive",
+    "share": 0.3
+   },
+   {
+    "item": "Porsche deposit fund",
+    "share": 0.15
+   },
+   {
+    "item": "Cocktails, poolside",
+    "share": 0.0999
+   },
+   {
+    "item": "New football for the club",
+    "share": 0.0001
    }
   ]
  }

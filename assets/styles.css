@@ -218,3 +218,9 @@ h3 { font-size: 0.95rem; margin: 20px 0 6px; }
 .verdict { margin: 10px 0 0; font-size: 0.85rem; font-weight: 600; }
 .whiner.minor { padding: 12px 16px; opacity: 0.9; }
 .whiner.minor h3 { font-size: 1.1rem; }
+
+.beach { margin: 0 0 16px; }
+.beach img { width: 100%; height: auto; border-radius: 12px; display: block; }
+.beach figcaption { font-size: 0.85rem; margin-top: 6px; font-style: italic; }
+.ledger li { grid-template-columns: 1fr auto auto; }
+.ledger li.total { border-top: 2px solid var(--ink); font-weight: 700; }
