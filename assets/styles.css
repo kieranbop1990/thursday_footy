@@ -47,7 +47,7 @@ code { font-size: 0.9em; }
   background:
     radial-gradient(circle at 50% 120%, transparent 0 90px, var(--line) 91px 93px, transparent 94px),
     linear-gradient(90deg, transparent calc(50% - 1px), var(--line) calc(50% - 1px) calc(50% + 1px), transparent calc(50% + 1px)),
-    repeating-linear-gradient(90deg, var(--pitch) 0 80px, var(--pitch-2) 80px 160px);
+    repeating-conic-gradient(var(--pitch) 0 25%, var(--pitch-2) 0 50%) 0 0 / 96px 96px;
 }
 .eyebrow {
   margin: 0;
@@ -169,3 +169,32 @@ footer { padding: 8px 20px 40px; font-size: 0.85rem; }
   .row { grid-template-columns: 32px 1fr 52px; }
   .row .bar { grid-column: 2 / 4; grid-row: 2; }
 }
+
+/* Chess touches */
+.rank.r1, .rank.r2, .rank.r3 { font-size: 1.05rem; font-weight: 400; }
+.tab span { margin-right: 2px; }
+h3 { font-size: 0.95rem; margin: 20px 0 6px; }
+
+.log { list-style: none; margin: 0; padding: 0; }
+.log li { display: grid; grid-template-columns: 110px 1fr auto; gap: 12px; padding: 8px 4px; border-top: 1px solid var(--bar-bg); font-size: 0.92rem; }
+.log li:first-child { border-top: 0; }
+
+.pawn-summary { display: flex; flex-wrap: wrap; gap: 10px; }
+.mini { background: var(--bar-bg); border-radius: 10px; padding: 10px 14px; min-width: 120px; }
+.mini b { display: block; font-size: 1.4rem; line-height: 1.1; }
+.mini span { font-size: 0.8rem; color: var(--muted); }
+
+.awards { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
+.award {
+  border: 1px solid var(--bar-bg);
+  border-radius: 12px;
+  padding: 16px;
+  background:
+    repeating-conic-gradient(var(--bar-bg) 0 25%, transparent 0 50%) top right / 16px 16px no-repeat;
+  background-size: 32px 32px;
+}
+.award-icon { font-size: 1.8rem; line-height: 1; }
+.award h3 { margin: 10px 0 2px; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
+.award-who { font-size: 1.25rem; font-weight: 700; margin: 0 0 6px; }
+.award p { margin: 0 0 4px; font-size: 0.88rem; }
+.runners { font-size: 0.8rem !important; }

@@ -1,4 +1,4 @@
-# Thursday Footy
+# East Leake Chess Club (Thursday Footy)
 
 A small static site for our Thursday night football, hosted on GitHub Pages.
 Right now it shows an **attendance leaderboard** and a grid of every Thursday.

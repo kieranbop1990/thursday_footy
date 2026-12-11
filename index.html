@@ -3,58 +3,106 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Thursday Footy</title>
-  <meta name="description" content="Attendance leaderboard for Thursday night football.">
+  <title>East Leake Chess Club</title>
+  <meta name="description" content="East Leake Chess Club: Thursday night football. Attendance, results, Man of the Match and pawns called up.">
   <link rel="icon" href="assets/ball.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
   <header class="hero">
     <div class="wrap">
-      <p class="eyebrow">Every Thursday, rain or shine</p>
-      <h1 id="title">Thursday Footy</h1>
-      <p class="sub" id="subtitle">Who keeps turning up.</p>
+      <p class="eyebrow"><span aria-hidden="true">♞</span> Thursday night football · est. 2023</p>
+      <h1 id="title">East Leake Chess Club</h1>
+      <p class="sub" id="subtitle">The only chess club where nobody has ever played chess.</p>
       <div class="stats" id="stats"></div>
     </div>
   </header>
 
-  <nav class="tabs wrap" aria-label="Sections">
-    <a class="tab active" href="#attendance" aria-current="page">Attendance</a>
+  <nav class="tabs wrap" aria-label="Sections" id="tabs">
+    <a class="tab" href="#attendance" data-tab="attendance"><span aria-hidden="true">♔</span> Attendance</a>
+    <a class="tab" href="#results" data-tab="results"><span aria-hidden="true">♜</span> Results</a>
+    <a class="tab" href="#motm" data-tab="motm"><span aria-hidden="true">♛</span> Man of the Match</a>
+    <a class="tab" href="#pawns" data-tab="pawns"><span aria-hidden="true">♟</span> Pawns called up</a>
+    <a class="tab" href="#awards" data-tab="awards"><span aria-hidden="true">♝</span> Club awards</a>
     <span class="tab soon" title="Coming soon">Next match</span>
-    <span class="tab soon" title="Coming soon">Wins</span>
-    <span class="tab soon" title="Coming soon">Man of the Match</span>
   </nav>
 
   <main class="wrap">
     <p class="banner" id="demo-banner" hidden>Showing made-up demo data. <a href="./">See the real thing</a>.</p>
 
-    <section id="attendance" class="card">
-      <div class="card-head">
-        <h2>Attendance leaderboard</h2>
-        <p class="muted" id="range"></p>
-      </div>
-      <p class="note muted" id="notes"></p>
-      <div id="board"></div>
-    </section>
+    <div class="panel" id="panel-attendance">
+      <section class="card">
+        <div class="card-head">
+          <h2>The Grandmasters of turning up</h2>
+          <p class="muted" id="range"></p>
+        </div>
+        <p class="note muted" id="notes"></p>
+        <div id="board"></div>
+      </section>
 
-    <section class="card">
-      <div class="card-head">
-        <h2>Every Thursday</h2>
-        <p class="muted">Each square is a Thursday. Hover or tap for who played.</p>
-      </div>
-      <div class="legend muted">
-        <span><i class="night played"></i>Played</span>
-        <span><i class="night played partial"></i>Partly known</span>
-        <span><i class="night cancelled"></i>No game</span>
-        <span><i class="night unknown"></i>No record</span>
-      </div>
-      <div id="nights" class="nights"></div>
-      <p class="night-detail muted" id="night-detail">&nbsp;</p>
-    </section>
+      <section class="card">
+        <div class="card-head">
+          <h2>Every Thursday</h2>
+          <p class="muted">Each square is a Thursday. Hover or tap for who played.</p>
+        </div>
+        <div class="legend muted">
+          <span><i class="night played"></i>Played</span>
+          <span><i class="night played partial"></i>Partly known</span>
+          <span><i class="night cancelled"></i>No game</span>
+          <span><i class="night unknown"></i>No record</span>
+        </div>
+        <div id="nights" class="nights"></div>
+        <p class="night-detail muted" id="night-detail">&nbsp;</p>
+      </section>
+    </div>
+
+    <div class="panel" id="panel-results" hidden>
+      <section class="card">
+        <div class="card-head">
+          <h2>Results board</h2>
+          <p class="muted">Win 3 pts, stalemate (draw) 1. Only Thursdays with a known result count.</p>
+        </div>
+        <div id="results-board"></div>
+      </section>
+      <section class="card">
+        <div class="card-head"><h2>Match log</h2></div>
+        <div id="match-log"></div>
+      </section>
+    </div>
+
+    <div class="panel" id="panel-motm" hidden>
+      <section class="card">
+        <div class="card-head">
+          <h2>Man of the Match</h2>
+          <p class="muted">Checkmate performances, as decided in the pub afterwards.</p>
+        </div>
+        <div id="motm-board"></div>
+      </section>
+    </div>
+
+    <div class="panel" id="panel-pawns" hidden>
+      <section class="card">
+        <div class="card-head">
+          <h2>Pawns called up</h2>
+          <p class="muted">Every +1, mate-of-a-mate and NPC drafted in to make the numbers.</p>
+        </div>
+        <div id="pawns"></div>
+      </section>
+    </div>
+    <div class="panel" id="panel-awards" hidden>
+      <section class="card">
+        <div class="card-head">
+          <h2>Club awards</h2>
+          <p class="muted">Handed out by the committee, based on what you lot type.</p>
+        </div>
+        <p class="note muted" id="awards-source"></p>
+        <div id="awards" class="awards"></div>
+      </section>
+    </div>
   </main>
 
   <footer class="wrap muted">
-    <p>Updated <span id="updated"></span>. Data lives in <code>data/footy.json</code>.</p>
+    <p>Updated <span id="updated"></span>. Data lives in <code>data/footy.json</code>. No chess was harmed.</p>
   </footer>
 
   <script src="assets/app.js"></script>

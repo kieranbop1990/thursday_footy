@@ -1,10 +1,11 @@
-// Thursday Footy: renders the site from data/footy.json.
+// East Leake Chess Club: renders the site from data/footy.json.
 // Add ?demo to the URL to preview with made-up data from data/sample.json.
 (function () {
   "use strict";
 
   var demo = new URLSearchParams(location.search).has("demo");
   var src = demo ? "data/sample.json" : "data/footy.json";
+  var PIECES = ["♔", "♕", "♖"];
 
   fetch(src, { cache: "no-store" })
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
@@ -13,69 +14,137 @@
       document.getElementById("board").appendChild(empty("Couldn't load the data", String(e)));
     });
 
+  // ---------- helpers ----------
   function el(tag, cls, text) {
     var n = document.createElement(tag);
     if (cls) n.className = cls;
     if (text != null) n.textContent = text;
     return n;
   }
-
   function empty(title, body) {
     var d = el("div", "empty");
     d.appendChild(el("b", null, title));
     d.appendChild(el("span", null, body));
     return d;
   }
-
   function fmtDate(iso, opts) {
     return new Date(iso + "T12:00:00").toLocaleDateString("en-GB", opts || { day: "numeric", month: "short", year: "numeric" });
   }
-
-  // Shared helpers, kept small so wins / MoM tables can reuse them later.
   function displayName(p) { return p.nickname || p.name; }
+  function pct(x) { return Math.round(x * 100) + "%"; }
 
-  function attendanceTable(data) {
+  // Give tied values the same rank.
+  function rankBy(rows, key) {
+    var rank = 0, prev = null;
+    rows.forEach(function (r, i) { var v = key(r); if (v !== prev) { rank = i + 1; prev = v; } r.rank = rank; });
+    return rows;
+  }
+
+  // A leaderboard row: rank badge, name + sub line, bar, big number + small line.
+  function row(r, sub, frac, big, small) {
+    var d = el("div", "row");
+    var badge = el("div", "rank" + (r.rank <= 3 ? " r" + r.rank : ""), r.rank <= 3 ? PIECES[r.rank - 1] : String(r.rank));
+    badge.title = "Rank " + r.rank;
+    d.appendChild(badge);
+    var who = el("div", "who");
+    who.appendChild(el("b", null, displayName(r.player)));
+    who.appendChild(el("small", null, sub));
+    d.appendChild(who);
+    var bar = el("div", "bar");
+    var fill = el("i");
+    fill.style.width = Math.round(frac * 100) + "%";
+    bar.appendChild(fill);
+    d.appendChild(bar);
+    var c = el("div", "count");
+    c.appendChild(el("b", null, String(big)));
+    c.appendChild(el("small", null, small));
+    d.appendChild(c);
+    return d;
+  }
+
+  // ---------- tabs ----------
+  function showTab() {
+    var name = (location.hash || "#attendance").slice(1);
+    if (!document.getElementById("panel-" + name)) name = "attendance";
+    document.querySelectorAll(".panel").forEach(function (p) { p.hidden = p.id !== "panel-" + name; });
+    document.querySelectorAll("#tabs .tab[data-tab]").forEach(function (t) {
+      var on = t.dataset.tab === name;
+      t.classList.toggle("active", on);
+      if (on) t.setAttribute("aria-current", "page"); else t.removeAttribute("aria-current");
+    });
+  }
+  window.addEventListener("hashchange", showTab);
+  showTab();
+
+  // ---------- stats ----------
+  function seasonNights(data) {
     var start = data.meta && data.meta.season_start;
-    var nights = data.nights
+    return data.nights
       .filter(function (n) { return !start || n.date >= start; })
       .sort(function (a, b) { return a.date < b.date ? -1 : 1; });
-    var played = nights.filter(function (n) { return n.status === "played"; });
+  }
 
-    var rows = data.players.map(function (p) {
-      var games = 0, streak = 0, best = 0, run = 0;
+  function attendanceRows(data, played) {
+    return rankBy(data.players.map(function (p) {
+      var games = 0, best = 0, run = 0;
       played.forEach(function (n) {
         if ((n.attendees || []).indexOf(p.id) !== -1) { games++; run++; best = Math.max(best, run); }
         else if (!n.partial) run = 0;
       });
-      streak = run;
-      return { player: p, games: games, pct: played.length ? games / played.length : 0, streak: streak, best: best };
-    }).filter(function (r) { return r.games > 0; });
-
-    rows.sort(function (a, b) { return b.games - a.games || b.streak - a.streak || a.player.name.localeCompare(b.player.name); });
-
-    var rank = 0, prev = null;
-    rows.forEach(function (r, i) { if (r.games !== prev) { rank = i + 1; prev = r.games; } r.rank = rank; });
-
-    return { nights: nights, played: played, rows: rows };
+      return { player: p, games: games, pct: played.length ? games / played.length : 0, streak: run, best: best };
+    }).filter(function (r) { return r.games > 0; })
+      .sort(function (a, b) { return b.games - a.games || b.streak - a.streak || a.player.name.localeCompare(b.player.name); }),
+    function (r) { return r.games; });
   }
 
+  function resultRows(data, played) {
+    var rec = {};
+    played.forEach(function (n) {
+      if (!n.result || !n.teams) return;
+      ["a", "b"].forEach(function (side) {
+        n.teams[side].players.forEach(function (id) {
+          if (id === "guest") return;
+          var r = rec[id] || (rec[id] = { w: 0, d: 0, l: 0 });
+          if (n.result.winner === "draw") r.d++;
+          else if (n.result.winner === side) r.w++;
+          else r.l++;
+        });
+      });
+    });
+    var byId = {};
+    data.players.forEach(function (p) { byId[p.id] = p; });
+    return rankBy(Object.keys(rec).filter(function (id) { return byId[id]; }).map(function (id) {
+      var r = rec[id], gp = r.w + r.d + r.l;
+      return { player: byId[id], w: r.w, d: r.d, l: r.l, gp: gp, pts: r.w * 3 + r.d, rate: gp ? r.w / gp : 0 };
+    }).sort(function (a, b) { return b.pts - a.pts || b.rate - a.rate || a.player.name.localeCompare(b.player.name); }),
+    function (r) { return r.pts; });
+  }
+
+  // ---------- render ----------
   function render(data) {
     var meta = data.meta || {};
+    if (meta.title) { document.getElementById("title").textContent = meta.title; document.title = meta.title; }
     document.getElementById("updated").textContent = meta.updated ? fmtDate(meta.updated) : "recently";
     document.getElementById("demo-banner").hidden = !demo;
     if (meta.notes) document.getElementById("notes").textContent = meta.notes;
 
-    var t = attendanceTable(data);
     var byId = {};
     data.players.forEach(function (p) { byId[p.id] = p; });
+    var nameOf = function (id) { return byId[id] ? displayName(byId[id]) : id; };
+
+    var nights = seasonNights(data);
+    var played = nights.filter(function (n) { return n.status === "played"; });
+    var att = attendanceRows(data, played);
+    var guestsTotal = played.reduce(function (s, n) { return s + (n.guests || []).length; }, 0);
 
     // Headline stats
     var stats = document.getElementById("stats");
-    var totalAppearances = t.played.reduce(function (s, n) { return s + (n.attendees || []).length; }, 0);
+    var appearances = played.reduce(function (s, n) { return s + (n.attendees || []).length + (n.guests || []).length; }, 0);
     [
-      [t.played.length, "Thursdays on record"],
-      [t.rows.length, "Players used"],
-      [t.played.length ? (totalAppearances / t.played.length).toFixed(1) : "0", "Avg turnout"]
+      [played.length, "Thursdays on record"],
+      [att.length, "Club members used"],
+      [played.length ? (appearances / played.length).toFixed(1) : "0", "Avg turnout"],
+      [guestsTotal, "Pawns called up"]
     ].forEach(function (s) {
       var d = el("div", "stat");
       d.appendChild(el("b", null, String(s[0])));
@@ -83,48 +152,26 @@
       stats.appendChild(d);
     });
 
-    if (t.nights.length) {
-      document.getElementById("range").textContent =
-        fmtDate(t.nights[0].date) + " to " + fmtDate(t.nights[t.nights.length - 1].date);
+    if (nights.length) {
+      document.getElementById("range").textContent = fmtDate(nights[0].date) + " to " + fmtDate(nights[nights.length - 1].date);
     }
 
-    // Leaderboard
+    // Attendance board
     var board = document.getElementById("board");
-    if (!t.rows.length) {
-      board.appendChild(empty("No Thursdays logged yet", "Once games are added to data/footy.json the leaderboard fills in here."));
-    }
-    t.rows.forEach(function (r) {
-      var row = el("div", "row");
-      row.appendChild(el("div", "rank" + (r.rank <= 3 ? " r" + r.rank : ""), String(r.rank)));
-
-      var who = el("div", "who");
-      who.appendChild(el("b", null, displayName(r.player)));
+    if (!att.length) board.appendChild(empty("No Thursdays logged yet", "Once games are added to data/footy.json the leaderboard fills in here."));
+    att.forEach(function (r) {
       var bits = [];
       if (r.player.nickname) bits.push(r.player.name);
       if (r.streak > 1) bits.push(r.streak + " in a row");
       if (r.best > 1) bits.push("best run " + r.best);
-      who.appendChild(el("small", null, bits.join(" · ")));
-      row.appendChild(who);
-
-      var bar = el("div", "bar");
-      var fill = el("i");
-      fill.style.width = Math.round(r.pct * 100) + "%";
-      bar.appendChild(fill);
-      bar.title = Math.round(r.pct * 100) + "% of Thursdays on record";
-      row.appendChild(bar);
-
-      var c = el("div", "count");
-      c.appendChild(el("b", null, String(r.games)));
-      c.appendChild(el("small", null, Math.round(r.pct * 100) + "%"));
-      row.appendChild(c);
-      board.appendChild(row);
+      board.appendChild(row(r, bits.join(" · "), r.pct, r.games, pct(r.pct)));
     });
 
     // Thursdays grid
     var grid = document.getElementById("nights");
     var detail = document.getElementById("night-detail");
-    if (!t.nights.length) grid.appendChild(el("span", "muted", "Nothing logged yet."));
-    t.nights.forEach(function (n) {
+    if (!nights.length) grid.appendChild(el("span", "muted", "Nothing logged yet."));
+    nights.forEach(function (n) {
       var b = el("button", "night " + n.status + (n.partial ? " partial" : ""));
       b.type = "button";
       var label = fmtDate(n.date, { weekday: "short", day: "numeric", month: "short", year: "numeric" });
@@ -134,14 +181,120 @@
           detail.textContent = label + (n.status === "unknown" ? ": no record. " : ": no game. ") + (n.note || "");
           return;
         }
-        var names = (n.attendees || []).map(function (id) { return byId[id] ? displayName(byId[id]) : id; });
-        var g = n.guests ? " plus " + n.guests + (n.guests > 1 ? " guests" : " guest") : "";
-        detail.textContent = label + ": " + names.join(", ") + g + "." + (n.partial ? " " + n.note : "");
+        var g = (n.guests || []).length;
+        var extra = g ? " plus " + g + (g > 1 ? " pawns" : " pawn") : "";
+        var mom = n.motm ? " MoM: " + nameOf(n.motm) + "." : "";
+        detail.textContent = label + ": " + (n.attendees || []).map(nameOf).join(", ") + extra + "." + mom + (n.partial ? " " + n.note : "");
       };
       b.addEventListener("mouseenter", show);
       b.addEventListener("focus", show);
       b.addEventListener("click", show);
       grid.appendChild(b);
     });
+
+    renderResults(data, played, nameOf);
+    renderMotm(played, byId);
+    renderPawns(played, nameOf);
+    renderAwards(data);
+  }
+
+  function renderResults(data, played, nameOf) {
+    var rows = resultRows(data, played);
+    var boardEl = document.getElementById("results-board");
+    var known = played.filter(function (n) { return n.result; });
+    if (!rows.length) {
+      boardEl.appendChild(empty("No results yet", "Add a result to a night in data/footy.json."));
+    } else {
+      boardEl.appendChild(el("p", "note muted", known.length + " of " + played.length + " Thursdays have a known result so far."));
+      var maxPts = rows[0].pts || 1;
+      rows.forEach(function (r) {
+        var sub = r.w + "W " + r.d + "D " + r.l + "L · win rate " + pct(r.rate);
+        boardEl.appendChild(row(r, sub, r.pts / maxPts, r.pts, "pts"));
+      });
+    }
+
+    var list = el("ul", "log");
+    played.slice().reverse().forEach(function (n) {
+      var li = el("li");
+      li.appendChild(el("b", null, fmtDate(n.date)));
+      var text;
+      if (!n.result) text = "Result not recorded";
+      else if (n.result.winner === "draw") text = "Stalemate";
+      else text = ((n.teams && n.teams[n.result.winner].name) || "Team " + n.result.winner) + " win";
+      if (n.result && n.result.score) text += " " + n.result.score.a + "–" + n.result.score.b;
+      li.appendChild(el("span", n.result ? "" : "muted", text));
+      li.appendChild(el("span", "muted", n.motm ? "♛ " + nameOf(n.motm) : ""));
+      list.appendChild(li);
+    });
+    document.getElementById("match-log").appendChild(list);
+  }
+
+  function renderMotm(played, byId) {
+    var tally = {};
+    played.forEach(function (n) { if (n.motm) (tally[n.motm] = tally[n.motm] || []).push(n.date); });
+    var rows = rankBy(Object.keys(tally).map(function (id) {
+      return { player: byId[id] || { name: id }, count: tally[id].length, dates: tally[id] };
+    }).sort(function (a, b) { return b.count - a.count || a.player.name.localeCompare(b.player.name); }),
+    function (r) { return r.count; });
+    var boardEl = document.getElementById("motm-board");
+    if (!rows.length) { boardEl.appendChild(empty("No winners yet", "Set motm on a night in data/footy.json.")); return; }
+    var max = rows[0].count;
+    rows.forEach(function (r) {
+      boardEl.appendChild(row(r, "Latest: " + fmtDate(r.dates[r.dates.length - 1]), r.count / max, r.count, r.count === 1 ? "award" : "awards"));
+    });
+  }
+
+  function renderPawns(played, nameOf) {
+    var wrap = document.getElementById("pawns");
+    var needing = played.filter(function (n) { return (n.guests || []).length; });
+    var total = needing.reduce(function (s, n) { return s + n.guests.length; }, 0);
+    if (!total) { wrap.appendChild(empty("No pawns needed", "A full board every week.")); return; }
+
+    var summary = el("div", "pawn-summary");
+    [[total, "pawns called up"], [needing.length, "Thursdays that needed one"],
+     [pct(needing.length / played.length), "of games on record"]].forEach(function (s) {
+      var d = el("div", "mini");
+      d.appendChild(el("b", null, String(s[0])));
+      d.appendChild(el("span", null, s[1]));
+      summary.appendChild(d);
+    });
+    wrap.appendChild(summary);
+
+    var hosts = {};
+    needing.forEach(function (n) { n.guests.forEach(function (g) { var h = g.host || "?"; hosts[h] = (hosts[h] || 0) + 1; }); });
+    var rows = rankBy(Object.keys(hosts).map(function (h) {
+      return { player: { name: h === "?" ? "Mates of mates" : nameOf(h) }, count: hosts[h] };
+    }).sort(function (a, b) { return b.count - a.count; }), function (r) { return r.count; });
+    wrap.appendChild(el("h3", null, "Top recruiters"));
+    var max = rows[0].count;
+    rows.forEach(function (r) { wrap.appendChild(row(r, "", r.count / max, r.count, r.count === 1 ? "pawn" : "pawns")); });
+
+    wrap.appendChild(el("h3", null, "Every call-up"));
+    var list = el("ul", "log");
+    needing.slice().reverse().forEach(function (n) {
+      var li = el("li");
+      li.appendChild(el("b", null, fmtDate(n.date)));
+      li.appendChild(el("span", null, n.guests.map(function (g) { return g.label; }).join(", ")));
+      li.appendChild(el("span"));
+      list.appendChild(li);
+    });
+    wrap.appendChild(list);
+  }
+
+  function renderAwards(data) {
+    var a = data.awards;
+    var grid = document.getElementById("awards");
+    if (!grid) return;
+    if (!a || !a.list || !a.list.length) { grid.appendChild(empty("No awards yet", "")); return; }
+    a.list.forEach(function (x) {
+      var c = el("article", "award");
+      c.appendChild(el("div", "award-icon", x.icon || "♟"));
+      c.appendChild(el("h3", null, x.title));
+      c.appendChild(el("p", "award-who", x.who));
+      c.appendChild(el("p", "muted", x.stat));
+      if (x.runners_up && x.runners_up.length) c.appendChild(el("p", "runners muted", "Runners-up: " + x.runners_up.join(", ")));
+      grid.appendChild(c);
+    });
+    if (a.source) document.getElementById("awards-source").textContent = a.source;
   }
 })();

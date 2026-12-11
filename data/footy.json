@@ -1,6 +1,6 @@
 {
  "meta": {
-  "title": "Thursday Footy",
+  "title": "East Leake Chess Club",
   "updated": "2026-12-11",
   "season_start": "2025-12-11",
   "notes": "Disappearing messages wiped most of the chat from mid-January to mid-September 2026, so those Thursdays have no record yet."
@@ -171,7 +171,16 @@
     "sav",
     "scott-a"
    ],
-   "guests": 2,
+   "guests": [
+    {
+     "label": "Sav +1",
+     "host": "sav"
+    },
+    {
+     "label": "Sav +2",
+     "host": "sav"
+    }
+   ],
    "teams": {
     "a": {
      "name": "Skins",
@@ -214,7 +223,7 @@
     "russell",
     "sean"
    ],
-   "guests": 0,
+   "guests": [],
    "teams": {
     "a": {
      "name": "Bibs",
@@ -328,7 +337,16 @@
     "sav",
     "scott-a"
    ],
-   "guests": 2,
+   "guests": [
+    {
+     "label": "Sav +1",
+     "host": "sav"
+    },
+    {
+     "label": "Curt + 1",
+     "host": "curtis"
+    }
+   ],
    "teams": {
     "a": {
      "name": "Bibs",
@@ -500,7 +518,7 @@
     "sam-n",
     "sav"
    ],
-   "guests": 0,
+   "guests": [],
    "teams": {
     "a": {
      "name": "Bibs",
@@ -546,7 +564,12 @@
     "sam-w",
     "sav"
    ],
-   "guests": 1,
+   "guests": [
+    {
+     "label": "Chris P +1",
+     "host": "chris-p"
+    }
+   ],
    "teams": {
     "a": {
      "name": "Bibs",
@@ -595,7 +618,16 @@
     "sav",
     "scott-a"
    ],
-   "guests": 2,
+   "guests": [
+    {
+     "label": "Adam 2.0",
+     "host": null
+    },
+    {
+     "label": "Michaels mate",
+     "host": null
+    }
+   ],
    "teams": {
     "a": {
      "name": "Bibs",
@@ -623,6 +655,10 @@
       "ben-h"
      ]
     }
+   },
+   "result": {
+    "winner": "b",
+    "source": "Kieran: comfortable win"
    }
   },
   {
@@ -642,7 +678,12 @@
     "scott-a",
     "sean"
    ],
-   "guests": 1,
+   "guests": [
+    {
+     "label": "Chris P +1",
+     "host": "chris-p"
+    }
+   ],
    "teams": {
     "a": {
      "name": "Bibs",
@@ -690,7 +731,16 @@
     "scott-a",
     "sean"
    ],
-   "guests": 2,
+   "guests": [
+    {
+     "label": "Ben +1",
+     "host": "ben-h"
+    },
+    {
+     "label": "Ben +2",
+     "host": "ben-h"
+    }
+   ],
    "teams": {
     "a": {
      "name": "Skins",
@@ -744,7 +794,7 @@
     "sav",
     "scott-a"
    ],
-   "guests": 0,
+   "guests": [],
    "teams": {
     "a": {
      "name": "Bibs",
@@ -768,7 +818,8 @@
       "chris-p"
      ]
     }
-   }
+   },
+   "motm": "scott-a"
   },
   {
    "date": "2026-11-05",
@@ -789,7 +840,7 @@
     "ryan",
     "sav"
    ],
-   "guests": 0,
+   "guests": [],
    "teams": {
     "a": {
      "name": "Bibs",
@@ -835,7 +886,12 @@
     "lewis",
     "sav"
    ],
-   "guests": 1,
+   "guests": [
+    {
+     "label": "JP+1",
+     "host": "jp"
+    }
+   ],
    "teams": {
     "a": {
      "name": "Bibs",
@@ -882,7 +938,7 @@
     "scott-a",
     "sean"
    ],
-   "guests": 0,
+   "guests": [],
    "teams": {
     "a": {
      "name": "Bibs",
@@ -908,6 +964,9 @@
       "rich"
      ]
     }
+   },
+   "result": {
+    "winner": "draw"
    }
   },
   {
@@ -925,7 +984,7 @@
     "sav",
     "sean"
    ],
-   "guests": 0,
+   "guests": [],
    "teams": {
     "a": {
      "name": "Skins",
@@ -978,7 +1037,12 @@
     "leigh",
     "sav"
    ],
-   "guests": 1,
+   "guests": [
+    {
+     "label": "NPC 1",
+     "host": "sav"
+    }
+   ],
    "teams": {
     "a": {
      "name": "Bibs",
@@ -1002,8 +1066,87 @@
       "dave"
      ]
     }
-   }
+   },
+   "result": {
+    "winner": "a"
+   },
+   "motm": "dave"
   }
  ],
- "upcoming": null
+ "upcoming": null,
+ "awards": {
+  "source": "Whole group chat since Dec 2023, as a share of each person's messages (min 40 messages).",
+  "list": [
+   {
+    "icon": "♚",
+    "title": "Club Secretary",
+    "who": "KG",
+    "stat": "1,415 messages, 85 polls and 78 reminders to pay your subs"
+   },
+   {
+    "icon": "♟",
+    "title": "Grand Moaner",
+    "who": "Robbo",
+    "stat": "Most \"ffs\" and \"fuming\" per message",
+    "runners_up": [
+     "Scott A",
+     "Russell"
+    ]
+   },
+   {
+    "icon": "✚",
+    "title": "Physio's Favourite",
+    "who": "Kris W",
+    "stat": "1 in 10 messages is about an ankle",
+    "runners_up": [
+     "Chris F (hat-trick on a torn calf)",
+     "Russell"
+    ]
+   },
+   {
+    "icon": "🏳",
+    "title": "Resigns the Game",
+    "who": "Leon B",
+    "stat": "Most likely to drop out, 1 in 10 messages",
+    "runners_up": [
+     "Lewis J",
+     "Sam N"
+    ]
+   },
+   {
+    "icon": "🍺",
+    "title": "Chair of the Pub Committee",
+    "who": "KC",
+    "stat": "1 in 5 messages is about the pub",
+    "runners_up": [
+     "Sam N",
+     "Lewis J"
+    ]
+   },
+   {
+    "icon": "♞",
+    "title": "GIF Grandmaster",
+    "who": "Scott A & Rich",
+    "stat": "28 GIFs each",
+    "runners_up": [
+     "Sav (most per message)"
+    ]
+   },
+   {
+    "icon": "😂",
+    "title": "Laughs at His Own Moves",
+    "who": "Ryan",
+    "stat": "51 crying-laughing emojis",
+    "runners_up": [
+     "Disco Dave (most per message)"
+    ]
+   },
+   {
+    "icon": "🖋",
+    "title": "Chief Correspondent",
+    "who": "Russell",
+    "stat": "Author of The Weekly Gambit"
+   }
+  ]
+ }
 }
