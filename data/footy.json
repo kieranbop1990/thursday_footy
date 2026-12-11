@@ -1232,60 +1232,133 @@
  "brownnose": {
   "season": "2026",
   "title": "The King's Court",
-  "about": "Every king needs a court. These are the loyal subjects who cheer the announcements, pay first and defer to the gaffer. Lifted straight from the chat.",
+  "about": "Agreeing with whoever spoke last, praising every call, talking up teammates. Ranked by sucking-up messages in the chat. A pattern emerges: most of the court sucks up to Scott A, and Scott A sucks up to everyone.",
   "lead_tag": "Chief brown noser",
   "tag": "Courtier",
   "rows": [
    {
-    "who": "Russell",
-    "title": "Bishop of the Admin Court",
-    "count": 3,
+    "who": "Scott A",
+    "title": "The Yes Man",
+    "count": 19,
     "quotes": [
-     "I'm all for banter but language like that is too much. I've removed your admin privileges",
-     "(asked what life's like in the cool club) Pretty good tbf"
+     "Was worried I'd miss Sam Noble's commands so glad I'm on Team Kieran",
+     "I retract everything I just said. Rich is a sound chap who will move mountains to meet his commitments",
+     "You're right. We all agree it should be more",
+     "I don't know how but you nailed it"
     ],
-    "verdict": "Kept his admin powers when Sav and Scott lost theirs. No further questions."
-   },
-   {
-    "who": "Sav",
-    "title": "The Teacher's Pet",
-    "count": 6,
-    "quotes": [
-     "Sent £15 for me, Jack & Lee #Christmas27",
-     "Paid for me & no pass",
-     "I'll put your request in to the Boss and report back"
-    ],
-    "verdict": "First to pay the subs six times. Moans about the skim, then pays into it first."
+    "verdict": "Even he admits it: \"Knew I shouldn't have complimented Rich.\" Also runs a secret other chat with Ryan."
    },
    {
     "who": "Rich",
-    "title": "The Loyal Squire",
+    "title": "Scott's Hype Man",
+    "count": 7,
+    "quotes": [
+     "Scott Adams could be the hero to save this Thursday night from oblivion",
+     "Whey!! Nice one. Worldy?",
+     "No way there's 6 players better than KC 🤩"
+    ],
+    "verdict": "KG: \"No one better kissing his ass than you.\""
+   },
+   {
+    "who": "Ryan",
+    "title": "The Press Officer",
+    "count": 5,
+    "quotes": [
+     "Congratulations on man of the match Scott Adams, well deserved",
+     "Even the best footballers have bad days"
+    ],
+    "verdict": "Message deleted by the admin. Took it to the other chat."
+   },
+   {
+    "who": "Lewis J",
+    "title": "The Campaign Manager",
     "count": 4,
     "quotes": [
-     "Let's go!",
-     "Cheers for tonight- good game!",
-     "Thanks mate"
+     "Scott Adams MOTM last night… 🏆",
+     "Great pun on 'poor' Leigh not being 'rich'!! 🔥"
     ],
-    "verdict": "First to cheer whenever KG confirms the game is on."
+    "verdict": "Named Scott MoM unprompted. Nobody asked."
    },
    {
-    "who": "Kris W",
-    "title": "The Polite Pawn",
+    "who": "Chris F",
+    "title": "The Pundit",
     "count": 3,
     "quotes": [
-     "Thanks Kieran 👍",
-     "Yeah cheers guys! Enjoyed the game! Well played all!"
+     "Is there any better contribution? Stops goals one end and scores them in the other? Some would call that the MVP"
     ],
-    "verdict": "Thanked the gaffer by name. A rare and dangerous move."
+    "verdict": "Would sell out a Sky Sports studio."
    },
    {
-    "who": "Sam W",
-    "title": "The Royal Deferrer",
-    "count": 1,
+    "who": "Disco Dave",
+    "title": "Honourable mention",
+    "tag": "Honourable mention",
+    "count": 4,
     "quotes": [
-     "Upto the gaffer I think"
+     "Great idea ! All in !!!"
+    ]
+   },
+   {
+    "who": "Tom",
+    "title": "Honourable mention",
+    "tag": "Honourable mention",
+    "count": 5,
+    "quotes": [
+     "Never disappoints. 👏🏼 👏🏼"
+    ]
+   }
+  ]
+ },
+ "sourgrapes": {
+  "season": "2026",
+  "title": "Sour Grapes",
+  "about": "The opposition benches. Resentment, sarcasm and rating disputes, straight from the chat.",
+  "lead_tag": "Most bitter",
+  "tag": "Sour grape",
+  "rows": [
+   {
+    "who": "Robbo",
+    "title": "The Ratings Lawyer",
+    "quotes": [
+     "Alright mate no need to lick my arse over it",
+     "He's given himself 8/10 when he completed 4 passes all game. Says it all",
+     "5.5 with a pub attendance, 2 good saves plus a worldie… the fume is real"
     ],
-    "verdict": "Wouldn't make a call without checking with the king first."
+    "verdict": "Demanded an upgrade, got MoM 10/10, still wasn't happy."
+   },
+   {
+    "who": "Ryan",
+    "title": "The Rebel",
+    "quotes": [
+     "Ahhhh shit have we not kicked him out the chat yet?",
+     "I'll meet you in the other chat Scott",
+     "Ask KG to chip in, he makes plenty off us"
+    ],
+    "verdict": "Plotting in a secret chat."
+   },
+   {
+    "who": "Rich",
+    "title": "The Appeals Committee",
+    "quotes": [
+     "My score has been dropped from 6.5 to 6",
+     "From the man who was leading the defence that conceded three goals in the first 10 mins…"
+    ],
+    "verdict": "Appeal pending. Wife has been notified."
+   },
+   {
+    "who": "Sav",
+    "title": "Mention",
+    "tag": "Also bitter",
+    "quotes": [
+     "Surely they roll the red carpet out for the best striker"
+    ]
+   },
+   {
+    "who": "Russell",
+    "title": "Mention",
+    "tag": "Also bitter",
+    "quotes": [
+     "Fed up of people making up +1s to make it look like they've got mates 🙄"
+    ]
    }
   ]
  }

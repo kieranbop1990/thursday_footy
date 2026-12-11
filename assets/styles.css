@@ -216,3 +216,5 @@ h3 { font-size: 0.95rem; margin: 20px 0 6px; }
 .whiner blockquote { margin: 8px 0; padding: 8px 12px; border-left: 3px solid var(--bar); background: var(--bar-bg); border-radius: 0 8px 8px 0; font-style: italic; }
 .whiner blockquote::before { content: "\201C"; } .whiner blockquote::after { content: "\201D"; }
 .verdict { margin: 10px 0 0; font-size: 0.85rem; font-weight: 600; }
+.whiner.minor { padding: 12px 16px; opacity: 0.9; }
+.whiner.minor h3 { font-size: 1.1rem; }

@@ -121,7 +121,7 @@
   }
 
   // ---------- render ----------
-  var CLEAR = ["stats", "range", "board", "nights", "results-board", "match-log", "motm-board", "pawns", "skim-board", "skim-about", "court-board", "court-about", "awards", "awards-source"];
+  var CLEAR = ["stats", "range", "board", "nights", "results-board", "match-log", "motm-board", "pawns", "skim-board", "skim-about", "court-board", "court-about", "grapes-board", "grapes-about", "awards", "awards-source"];
 
   function render(data) {
     var meta = data.meta || {};
@@ -221,13 +221,14 @@
     });
 
     if (soon) {
-      ["results-board", "motm-board", "pawns", "skim-board", "court-board"].forEach(function (id) { document.getElementById(id).appendChild(comingSoon()); });
+      ["results-board", "motm-board", "pawns", "skim-board", "court-board", "grapes-board"].forEach(function (id) { document.getElementById(id).appendChild(comingSoon()); });
     } else {
       renderResults(data, played, nameOf);
       renderMotm(played, byId);
       renderPawns(played, nameOf);
-      renderCases(data.skim, "skim-board", "skim-about", "court-board", "court-about", "No complaints filed", "The skim stands unchallenged this season.");
-      renderCases(data.brownnose, "court-board", "court-about", "The court is empty", "Nobody has sucked up yet this season.");
+      renderCases(data.skim, "skim-board", "skim-about", "court-board", "court-about", "grapes-board", "grapes-about", "No complaints filed", "The skim stands unchallenged this season.");
+      renderCases(data.brownnose, "court-board", "court-about", "grapes-board", "grapes-about", "The court is empty", "Nobody has sucked up yet this season.");
+      renderCases(data.sourgrapes, "grapes-board", "grapes-about", "No sour grapes", "Everyone is suspiciously happy this season.");
     }
     renderAwards(data);
   }
@@ -328,11 +329,12 @@
     k.rows.forEach(function (x, i) {
       var c = el("article", "whiner" + (i === 0 ? " lead" : ""));
       var head = el("div", "whiner-head");
-      head.appendChild(el("span", "whiner-tag", i === 0 ? (k.lead_tag || "Number one") : (k.tag || "Case") + " " + (i + 1)));
+      head.appendChild(el("span", "whiner-tag", x.tag || (i === 0 ? (k.lead_tag || "Number one") : (k.tag || "Case") + " " + (i + 1))));
       if (x.count) head.appendChild(el("span", "muted", x.count + (x.count === 1 ? " offence" : " offences") + " on file"));
       c.appendChild(head);
       c.appendChild(el("h3", null, x.who));
-      if (x.title) c.appendChild(el("p", "whiner-title muted", x.title));
+      if (x.tag) c.className += " minor";
+      if (x.title && !x.tag) c.appendChild(el("p", "whiner-title muted", x.title));
       (x.quotes || []).forEach(function (q) { c.appendChild(el("blockquote", null, q)); });
       if (x.verdict) c.appendChild(el("p", "verdict", "Verdict: " + x.verdict));
       grid.appendChild(c);
