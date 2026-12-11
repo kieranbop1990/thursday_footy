@@ -121,8 +121,7 @@
   },
   {
    "id": "ed",
-   "name": "Ed",
-   "nickname": "Lord Ed"
+   "name": "Lord Ed"
   },
   {
    "id": "leon",
@@ -152,10 +151,6 @@
   {
    "id": "kev",
    "name": "Kev W"
-  },
-  {
-   "id": "ben-b",
-   "name": "Ben (Brendan's dad)"
   }
  ],
  "nights": [
@@ -258,7 +253,7 @@
    "status": "played",
    "partial": true,
    "attendees": [
-    "ben-b",
+    "ben-y",
     "kev",
     "kieran",
     "leigh",
