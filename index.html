@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thursday Footy</title>
+  <meta name="description" content="Attendance leaderboard for Thursday night football.">
+  <link rel="icon" href="assets/ball.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Every Thursday, rain or shine</p>
+      <h1 id="title">Thursday Footy</h1>
+      <p class="sub" id="subtitle">Who keeps turning up.</p>
+      <div class="stats" id="stats"></div>
+    </div>
+  </header>
+
+  <nav class="tabs wrap" aria-label="Sections">
+    <a class="tab active" href="#attendance" aria-current="page">Attendance</a>
+    <span class="tab soon" title="Coming soon">Next match</span>
+    <span class="tab soon" title="Coming soon">Wins</span>
+    <span class="tab soon" title="Coming soon">Man of the Match</span>
+  </nav>
+
+  <main class="wrap">
+    <p class="banner" id="demo-banner" hidden>Showing made-up demo data. <a href="./">See the real thing</a>.</p>
+
+    <section id="attendance" class="card">
+      <div class="card-head">
+        <h2>Attendance leaderboard</h2>
+        <p class="muted" id="range"></p>
+      </div>
+      <div id="board"></div>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <h2>Every Thursday</h2>
+        <p class="muted">Each square is a Thursday. Hover or tap for who played.</p>
+      </div>
+      <div id="nights" class="nights"></div>
+      <p class="night-detail muted" id="night-detail">&nbsp;</p>
+    </section>
+  </main>
+
+  <footer class="wrap muted">
+    <p>Updated <span id="updated"></span>. Data lives in <code>data/footy.json</code>.</p>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>

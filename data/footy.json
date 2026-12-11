@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "title": "Thursday Footy",
+    "updated": "2026-12-11",
+    "season_start": "2025-12-11"
+  },
+  "players": [
+    { "id": "kieran", "name": "Kieran" },
+    { "id": "russell", "name": "Russell" },
+    { "id": "adam-lintin", "name": "Adam Lintin" },
+    { "id": "chris-claypole", "name": "Chris Claypole" },
+    { "id": "aaron-richardson", "name": "Aaron Richardson" },
+    { "id": "aidan", "name": "Aidan" }
+  ],
+  "nights": [],
+  "upcoming": null
+}

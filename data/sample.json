@@ -1,0 +1,2234 @@
+{
+ "meta": {
+  "title": "Thursday Footy (demo data)",
+  "updated": "2026-12-11",
+  "season_start": "2025-12-11",
+  "demo": true
+ },
+ "players": [
+  {
+   "id": "alex-ash",
+   "name": "Alex Ash"
+  },
+  {
+   "id": "ben-birch",
+   "name": "Ben Birch"
+  },
+  {
+   "id": "cal-cedar",
+   "name": "Cal Cedar",
+   "nickname": "Cal"
+  },
+  {
+   "id": "dan-dale",
+   "name": "Dan Dale"
+  },
+  {
+   "id": "eli-elm",
+   "name": "Eli Elm"
+  },
+  {
+   "id": "finn-fir",
+   "name": "Finn Fir"
+  },
+  {
+   "id": "gus-glen",
+   "name": "Gus Glen"
+  },
+  {
+   "id": "hal-hazel",
+   "name": "Hal Hazel"
+  },
+  {
+   "id": "ian-ivy",
+   "name": "Ian Ivy"
+  },
+  {
+   "id": "jay-juniper",
+   "name": "Jay Juniper"
+  },
+  {
+   "id": "kit-larch",
+   "name": "Kit Larch"
+  },
+  {
+   "id": "lou-maple",
+   "name": "Lou Maple"
+  },
+  {
+   "id": "max-oak",
+   "name": "Max Oak",
+   "nickname": "Big Max"
+  },
+  {
+   "id": "ned-pine",
+   "name": "Ned Pine"
+  },
+  {
+   "id": "ola-rowan",
+   "name": "Ola Rowan"
+  },
+  {
+   "id": "pat-spruce",
+   "name": "Pat Spruce"
+  },
+  {
+   "id": "ray-teak",
+   "name": "Ray Teak"
+  },
+  {
+   "id": "sam-willow",
+   "name": "Sam Willow"
+  }
+ ],
+ "nights": [
+  {
+   "date": "2025-12-11",
+   "status": "played",
+   "attendees": [
+    "alex-ash",
+    "ben-birch",
+    "cal-cedar",
+    "dan-dale",
+    "eli-elm",
+    "finn-fir",
+    "gus-glen",
+    "hal-hazel",
+    "ian-ivy",
+    "jay-juniper",
+    "kit-larch",
+    "ned-pine",
+    "ola-rowan"
+   ],
+   "teams": {
+    "a": {
+     "name": "Bibs",
+     "players": [
+      "ben-birch",
+      "eli-elm",
+      "finn-fir",
+      "jay-juniper",
+      "kit-larch",
+      "ola-rowan"
+     ]
+    },
+    "b": {
+     "name": "Non-bibs",
+     "players": [
+      "alex-ash",
+      "cal-cedar",
+      "dan-dale",
+      "gus-glen",
+      "hal-hazel",
+      "ian-ivy",
+      "ned-pine"
+     ]
+    }
+   },
+   "result": {
+    "winner": "draw",
+    "score": {
+     "a": 5,
+     "b": 4
+    }
+   },
+   "motm": "ned-pine"
+  },
+  {
+   "date": "2025-12-18",
+   "status": "played",
+   "attendees": [
+    "alex-ash",
+    "ben-birch",
+    "cal-cedar",
+    "dan-dale",
+    "eli-elm",
+    "finn-fir",
+    "gus-glen",
+    "ian-ivy",
+    "kit-larch",
+    "lou-maple",
+    "max-oak",
+    "ola-rowan"
+   ],
+   "teams": {
+    "a": {
+     "name": "Bibs",
+     "players": [
+      "alex-ash",
+      "cal-cedar",
+      "dan-dale",
+      "finn-fir",
+      "gus-glen",
+      "ola-rowan"
+     ]
+    },
+    "b": {
+     "name": "Non-bibs",
+     "players": [
+      "ben-birch",
+      "eli-elm",
+      "ian-ivy",
+      "kit-larch",
+      "lou-maple",
+      "max-oak"
+     ]
+    }
+   },
+   "result": {
+    "winner": "b",
+    "score": {
+     "a": 3,
+     "b": 4
+    }
+   },
+   "motm": "ben-birch"
+  },
+  {
+   "date": "2025-12-25",
+   "status": "played",
+   "attendees": [
+    "alex-ash",
+    "ben-birch",
+    "cal-cedar",
+    "dan-dale",
+    "eli-elm",
+    "finn-fir",
+    "ian-ivy",
+    "kit-larch"
+   ],
+   "teams": {
+    "a": {
+     "name": "Bibs",
+     "players": [
+      "eli-elm",
+      "finn-fir",
+      "ian-ivy",
+      "kit-larch"
+     ]
+    },
+    "b": {
+     "name": "Non-bibs",
+     "players": [
+      "alex-ash",
+      "ben-birch",
+      "cal-cedar",
+      "dan-dale"
+     ]
+    }
+   },
+   "result": {
+    "winner": "a",
+    "score": {
+     "a": 7,
+     "b": 5
+    }
+   },
+   "motm": "kit-larch"
+  },
+  {
+   "date": "2026-01-01",
+   "status": "played",
+   "attendees": [
+    "alex-ash",
+    "ben-birch",
+    "cal-cedar",
+    "dan-dale",
+    "eli-elm",
+    "finn-fir",
+    "gus-glen",
+    "hal-hazel",
+    "lou-maple",
+    "max-oak",
+    "ned-pine",
+    "ola-rowan",
+    "ray-teak"
+   ],
+   "teams": {
+    "a": {
+     "name": "Bibs",
+     "players": [
+      "ben-birch",
+      "dan-dale",
+      "finn-fir",
+      "hal-hazel",
+      "lou-maple",
+      "max-oak"
+     ]
+    },
+    "b": {
+     "name": "Non-bibs",
+     "players": [
+      "alex-ash",
+      "cal-cedar",
+      "eli-elm",
+      "gus-glen",
+      "ned-pine",
+      "ola-rowan",
+      "ray-teak"
+     ]
+    }
+   },
+   "result": {
+    "winner": "b",
+    "score": {
+     "a": 11,
+     "b": 9
+    }
+   },
+   "motm": "ned-pine"
+  },
+  {
+   "date": "2026-01-08",
+   "status": "played",
+   "attendees": [
+    "alex-ash",
+    "ben-birch",
+    "cal-cedar",
+    "dan-dale",
+    "eli-elm",
+    "finn-fir",
+    "gus-glen",
+    "hal-hazel",
+    "ian-ivy",
+    "jay-juniper",
+    "kit-larch",
+    "lou-maple",
+    "max-oak",
+    "pat-spruce"
+   ],
+   "teams": {
+    "a": {
+     "name": "Bibs",
+     "players": [
+      "alex-ash",
+      "cal-cedar",
+      "dan-dale",
+      "eli-elm",
+      "gus-glen",
+      "kit-larch",
+      "pat-spruce"
+     ]
+    },
+    "b": {
+     "name": "Non-bibs",
+     "players": [
+      "ben-birch",
+      "finn-fir",
+      "hal-hazel",
+      "ian-ivy",
+      "jay-juniper",
+      "lou-maple",
+      "max-oak"
+     ]
+    }
+   },
+   "result": {
+    "winner": "draw",
+    "score": {
+     "a": 7,
+     "b": 10
+    }
+   },
+   "motm": "finn-fir"
+  },
+  {
+   "date": "2026-01-15",
+   "status": "played",
+   "attendees": [
+    "alex-ash",
+    "ben-birch",
+    "dan-dale",
+    "eli-elm",
+    "hal-hazel",
+    "jay-juniper",
+    "ola-rowan"
+   ],
+   "teams": {
+    "a": {
+     "name": "Bibs",
+     "players": [
+      "alex-ash",
+      "dan-dale",
+      "ola-rowan"
+     ]
+    },
+    "b": {
+     "name": "Non-bibs",
+     "players": [
+      "ben-birch",
+      "eli-elm",
+      "hal-hazel",
+      "jay-juniper"
+     ]
+    }
+   },
+   "result": {
+    "winner": "a",
+    "score": {
+     "a": 11,
+     "b": 10
+    }
+   },
+   "motm": "dan-dale"
+  },
+  {
+   "date": "2026-01-22",
+   "status": "played",
+   "attendees": [
+    "ben-birch",
+    "cal-cedar",
+    "dan-dale",
+    "eli-elm",
+    "finn-fir",
+    "ian-ivy",
+    "kit-larch",
+    "lou-maple",
+    "sam-willow"
+   ],
+   "teams": {
+    "a": {
+     "name": "Bibs",
+     "players": [
+      "dan-dale",
+      "eli-elm",
+      "finn-fir",
+      "lou-maple"
+     ]
+    },
+    "b": {
+     "name": "Non-bibs",
+     "players": [
+      "ben-birch",
+      "cal-cedar",
+      "ian-ivy",
+      "kit-larch",
+      "sam-willow"
+     ]
+    }
+   },
+   "result": {
+    "winner": "b",
+    "score": {
+     "a": 5,
+     "b": 9
+    }
+   },
+   "motm": "sam-willow"
+  },
+  {
+   "date": "2026-01-29",
+   "status": "played",
+   "attendees": [
+    "alex-ash",
+    "ben-birch",
+    "cal-cedar",
+    "dan-dale",
+    "eli-elm",
+    "finn-fir",
+    "hal-hazel",
+    "jay-juniper",
+    "pat-spruce",
+    "sam-willow"
+   ],
+   "teams": {
+    "a": {
+     "name": "Bibs",
+     "players": [
+      "alex-ash",
+      "eli-elm",
+      "finn-fir",
+      "hal-hazel",
+      "jay-juniper"
+     ]
+    },
+    "b": {
+     "name": "Non-bibs",
+     "players": [
+      "ben-birch",
+      "cal-cedar",
+      "dan-dale",
+      "pat-spruce",
+      "sam-willow"
+     ]
+    }
+   },
+   "result": {
+    "winner": "b",
+    "score": {
+     "a": 11,
+     "b": 6
+    }
+   },
+   "motm": "ben-birch"
+  },
+  {
+   "date": "2026-02-05",
+   "status": "played",
+   "attendees": [
+    "alex-ash",
+    "ben-birch",
+    "cal-cedar",
+    "dan-dale",
+    "finn-fir",
+    "hal-hazel",
+    "kit-larch",
+    "lou-maple"
+   ],
+   "teams": {
+    "a": {
+     "name": "Bibs",
+     "players": [
+      "ben-birch",
+      "hal-hazel",
+      "kit-larch",
+      "lou-maple"
+     ]
+    },
+    "b": {
+     "name": "Non-bibs",
+     "players": [
+      "alex-ash",
+      "cal-cedar",
+      "dan-dale",
+      "finn-fir"
+     ]
+    }
+   },
+   "result": {
+    "winner": "a",
+    "score": {
+     "a": 11,
+     "b": 3
+    }
+   },
+   "motm": "hal-hazel"
+  },
+  {
+   "date": "2026-02-12",
+   "status": "played",
+   "attendees": [
+    "alex-ash",
+    "ben-birch",
+    "cal-cedar",
+    "dan-dale",
+    "finn-fir",
+    "gus-glen",
+    "jay-juniper",
+    "kit-larch",
+    "ola-rowan"
+   ],
+   "teams": {
+    "a": {
+     "name": "Bibs",
+     "players": [
+      "alex-ash",
+      "cal-cedar",
+      "finn-fir",
+      "gus-glen"
+     ]
+    },
+    "b": {
+     "name": "Non-bibs",
+     "players": [
+      "ben-birch",
+      "dan-dale",
+      "jay-juniper",
+      "kit-larch",
+      "ola-rowan"
+     ]
+    }
+   },
+   "result": {
+    "winner": "b",
+    "score": {
+     "a": 8,
+     "b": 4
+    }
+   },
+   "motm": "gus-glen"
+  },
+  {
+   "date": "2026-02-19",
+   "status": "played",
+   "attendees": [
+    "alex-ash",
+    "ben-birch",
+    "cal-cedar",
+    "dan-dale",
+    "finn-fir",
+    "gus-glen",
+    "hal-hazel",
+    "ian-ivy",
+    "jay-juniper",
+    "lou-maple",
+    "ned-pine"
+   ],
+   "teams": {
+    "a": {
+     "name": "Bibs",
+     "players": [
+      "alex-ash",
+      "ben-birch",
+      "finn-fir",
+      "ian-ivy",
+      "lou-maple"
+     ]
+    },
+    "b": {
+     "name": "Non-bibs",
+     "players": [
+      "cal-cedar",
+      "dan-dale",
+      "gus-glen",
+      "hal-hazel",
+      "jay-juniper",
+      "ned-pine"
+     ]
+    }
+   },
+   "result": {
+    "winner": "draw",
+    "score": {
+     "a": 10,
+     "b": 10
+    }
+   },
+   "motm": "ian-ivy"
+  },
+  {
+   "date": "2026-02-26",
+   "status": "played",
+   "attendees": [
+    "alex-ash",
+    "ben-birch",
+    "dan-dale",
+    "finn-fir",
+    "hal-hazel",
+    "ian-ivy",
+    "kit-larch"
+   ],
+   "teams": {
+    "a": {
+     "name": "Bibs",
+     "players": [
+      "alex-ash",
+      "ben-birch",
+      "ian-ivy"
+     ]
+    },
+    "b": {
+     "name": "Non-bibs",
+     "players": [
+      "dan-dale",
+      "finn-fir",
+      "hal-hazel",
+      "kit-larch"
+     ]
+    }
+   },
+   "result": {
+    "winner": "a",
+    "score": {
+     "a": 5,
+     "b": 9
+    }
+   },
+   "motm": "ian-ivy"
+  },
+  {
+   "date": "2026-03-05",
+   "status": "played",
+   "attendees": [
+    "alex-ash",
+    "ben-birch",
+    "cal-cedar",
+    "dan-dale",
+    "eli-elm",
+    "finn-fir",
+    "gus-glen",
+    "hal-hazel",
+    "jay-juniper",
+    "max-oak"
+   ],
+   "teams": {
+    "a": {
+     "name": "Bibs",
+     "players": [
+      "alex-ash",
+      "ben-birch",
+      "finn-fir",
+      "gus-glen",
+      "jay-juniper"
+     ]
+    },
+    "b": {
+     "name": "Non-bibs",
+     "players": [
+      "cal-cedar",
+      "dan-dale",
+      "eli-elm",
+      "hal-hazel",
+      "max-oak"
+     ]
+    }
+   },
+   "result": {
+    "winner": "a",
+    "score": {
+     "a": 7,
+     "b": 3
+    }
+   },
+   "motm": "alex-ash"
+  },
+  {
+   "date": "2026-03-12",
+   "status": "cancelled",
+   "note": "Pitch closed"
+  },
+  {
+   "date": "2026-03-19",
+   "status": "played",
+   "attendees": [
+    "ben-birch",
+    "cal-cedar",
+    "dan-dale",
+    "eli-elm",
+    "finn-fir",
+    "gus-glen",
+    "hal-hazel",
+    "kit-larch",
+    "lou-maple",
+    "max-oak",
+    "ned-pine",
+    "ray-teak"
+   ],
+   "teams": {
+    "a": {
+     "name": "Bibs",
+     "players": [
+      "gus-glen",
+      "hal-hazel",
+      "kit-larch",
+      "lou-maple",
+      "max-oak",
+      "ned-pine"
+     ]
+    },
+    "b": {
+     "name": "Non-bibs",
+     "players": [
+      "ben-birch",
+      "cal-cedar",
+      "dan-dale",
+      "eli-elm",
+      "finn-fir",
+      "ray-teak"
+     ]
+    }
+   },
+   "result": {
+    "winner": "draw",
+    "score": {
+     "a": 7,
+     "b": 12
+    }
+   },
+   "motm": "kit-larch"
+  },
+  {
+   "date": "2026-03-26",
+   "status": "played",
+   "attendees": [
+    "alex-ash",
+    "ben-birch",
+    "cal-cedar",
+    "dan-dale",
+    "eli-elm",
+    "finn-fir",
+    "hal-hazel",
+    "ian-ivy",
+    "kit-larch",
+    "lou-maple",
+    "max-oak",
+    "ned-pine"
+   ],
+   "teams": {
+    "a": {
+     "name": "Bibs",
+     "players": [
+      "alex-ash",
+      "dan-dale",
+      "finn-fir",
+      "ian-ivy",
+      "kit-larch",
+      "lou-maple"
+     ]
+    },
+    "b": {
+     "name": "Non-bibs",
+     "players": [
+      "ben-birch",
+      "cal-cedar",
+      "eli-elm",
+      "hal-hazel",
+      "max-oak",
+      "ned-pine"
+     ]
+    }
+   },
+   "result": {
+    "winner": "draw",
+    "score": {
+     "a": 6,
+     "b": 4
+    }
+   },
+   "motm": "ned-pine"
+  },
+  {
+   "date": "2026-04-02",
+   "status": "played",
+   "attendees": [
+    "alex-ash",
+    "ben-birch",
+    "dan-dale",
+    "eli-elm",
+    "hal-hazel",
+    "ian-ivy",
+    "kit-larch"
+   ],
+   "teams": {
+    "a": {
+     "name": "Bibs",
+     "players": [
+      "ben-birch",
+      "dan-dale",
+      "eli-elm"
+     ]
+    },
+    "b": {
+     "name": "Non-bibs",
+     "players": [
+      "alex-ash",
+      "hal-hazel",
+      "ian-ivy",
+      "kit-larch"
+     ]
+    }
+   },
+   "result": {
+    "winner": "a",
+    "score": {
+     "a": 3,
+     "b": 3
+    }
+   },
+   "motm": "eli-elm"
+  },
+  {
+   "date": "2026-04-09",
+   "status": "played",
+   "attendees": [
+    "ben-birch",
+    "cal-cedar",
+    "dan-dale",
+    "eli-elm",
+    "finn-fir",
+    "gus-glen",
+    "hal-hazel",
+    "ian-ivy",
+    "jay-juniper",
+    "max-oak"
+   ],
+   "teams": {
+    "a": {
+     "name": "Bibs",
+     "players": [
+      "ben-birch",
+      "cal-cedar",
+      "dan-dale",
+      "finn-fir",
+      "ian-ivy"
+     ]
+    },
+    "b": {
+     "name": "Non-bibs",
+     "players": [
+      "eli-elm",
+      "gus-glen",
+      "hal-hazel",
+      "jay-juniper",
+      "max-oak"
+     ]
+    }
+   },
+   "result": {
+    "winner": "b",
+    "score": {
+     "a": 7,
+     "b": 3
+    }
+   },
+   "motm": "eli-elm"
+  },
+  {
+   "date": "2026-04-16",
+   "status": "played",
+   "attendees": [
+    "alex-ash",
+    "ben-birch",
+    "cal-cedar",
+    "dan-dale",
+    "eli-elm",
+    "finn-fir",
+    "gus-glen",
+    "hal-hazel",
+    "ian-ivy",
+    "kit-larch",
+    "lou-maple"
+   ],
+   "teams": {
+    "a": {
+     "name": "Bibs",
+     "players": [
+      "cal-cedar",
+      "finn-fir",
+      "gus-glen",
+      "hal-hazel",
+      "lou-maple"
+     ]
+    },
+    "b": {
+     "name": "Non-bibs",
+     "players": [
+      "alex-ash",
+      "ben-birch",
+      "dan-dale",
+      "eli-elm",
+      "ian-ivy",
+      "kit-larch"
+     ]
+    }
+   },
+   "result": {
+    "winner": "b",
+    "score": {
+     "a": 9,
+     "b": 6
+    }
+   },
+   "motm": "gus-glen"
+  },
+  {
+   "date": "2026-04-23",
+   "status": "cancelled",
+   "note": "Pitch closed"
+  },
+  {
+   "date": "2026-04-30",
+   "status": "played",
+   "attendees": [
+    "alex-ash",
+    "ben-birch",
+    "cal-cedar",
+    "dan-dale",
+    "eli-elm",
+    "finn-fir",
+    "gus-glen",
+    "hal-hazel",
+    "ian-ivy",
+    "kit-larch",
+    "lou-maple"
+   ],
+   "teams": {
+    "a": {
+     "name": "Bibs",
+     "players": [
+      "dan-dale",
+      "eli-elm",
+      "hal-hazel",
+      "ian-ivy",
+      "lou-maple"
+     ]
+    },
+    "b": {
+     "name": "Non-bibs",
+     "players": [
+      "alex-ash",
+      "ben-birch",
+      "cal-cedar",
+      "finn-fir",
+      "gus-glen",
+      "kit-larch"
+     ]
+    }
+   },
+   "result": {
+    "winner": "draw",
+    "score": {
+     "a": 7,
+     "b": 7
+    }
+   },
+   "motm": "cal-cedar"
+  },
+  {
+   "date": "2026-05-07",
+   "status": "cancelled",
+   "note": "Pitch closed"
+  },
+  {
+   "date": "2026-05-14",
+   "status": "played",
+   "attendees": [
+    "alex-ash",
+    "ben-birch",
+    "dan-dale",
+    "finn-fir",
+    "gus-glen",
+    "jay-juniper",
+    "max-oak",
+    "ray-teak"
+   ],
+   "teams": {
+    "a": {
+     "name": "Bibs",
+     "players": [
+      "alex-ash",
+      "dan-dale",
+      "finn-fir",
+      "jay-juniper"
+     ]
+    },
+    "b": {
+     "name": "Non-bibs",
+     "players": [
+      "ben-birch",
+      "gus-glen",
+      "max-oak",
+      "ray-teak"
+     ]
+    }
+   },
+   "result": {
+    "winner": "b",
+    "score": {
+     "a": 12,
+     "b": 5
+    }
+   },
+   "motm": "ben-birch"
+  },
+  {
+   "date": "2026-05-21",
+   "status": "played",
+   "attendees": [
+    "alex-ash",
+    "ben-birch",
+    "cal-cedar",
+    "dan-dale",
+    "eli-elm",
+    "finn-fir",
+    "ian-ivy",
+    "jay-juniper",
+    "max-oak",
+    "ola-rowan"
+   ],
+   "teams": {
+    "a": {
+     "name": "Bibs",
+     "players": [
+      "alex-ash",
+      "cal-cedar",
+      "eli-elm",
+      "ian-ivy",
+      "max-oak"
+     ]
+    },
+    "b": {
+     "name": "Non-bibs",
+     "players": [
+      "ben-birch",
+      "dan-dale",
+      "finn-fir",
+      "jay-juniper",
+      "ola-rowan"
+     ]
+    }
+   },
+   "result": {
+    "winner": "a",
+    "score": {
+     "a": 8,
+     "b": 11
+    }
+   },
+   "motm": "cal-cedar"
+  },
+  {
+   "date": "2026-05-28",
+   "status": "played",
+   "attendees": [
+    "alex-ash",
+    "ben-birch",
+    "cal-cedar",
+    "dan-dale",
+    "finn-fir",
+    "hal-hazel",
+    "ian-ivy",
+    "sam-willow"
+   ],
+   "teams": {
+    "a": {
+     "name": "Bibs",
+     "players": [
+      "alex-ash",
+      "ben-birch",
+      "cal-cedar",
+      "finn-fir"
+     ]
+    },
+    "b": {
+     "name": "Non-bibs",
+     "players": [
+      "dan-dale",
+      "hal-hazel",
+      "ian-ivy",
+      "sam-willow"
+     ]
+    }
+   },
+   "result": {
+    "winner": "a",
+    "score": {
+     "a": 3,
+     "b": 9
+    }
+   },
+   "motm": "dan-dale"
+  },
+  {
+   "date": "2026-06-04",
+   "status": "played",
+   "attendees": [
+    "alex-ash",
+    "ben-birch",
+    "eli-elm",
+    "finn-fir",
+    "gus-glen",
+    "ian-ivy",
+    "jay-juniper",
+    "lou-maple",
+    "ray-teak"
+   ],
+   "teams": {
+    "a": {
+     "name": "Bibs",
+     "players": [
+      "finn-fir",
+      "ian-ivy",
+      "jay-juniper",
+      "lou-maple"
+     ]
+    },
+    "b": {
+     "name": "Non-bibs",
+     "players": [
+      "alex-ash",
+      "ben-birch",
+      "eli-elm",
+      "gus-glen",
+      "ray-teak"
+     ]
+    }
+   },
+   "result": {
+    "winner": "draw",
+    "score": {
+     "a": 9,
+     "b": 4
+    }
+   },
+   "motm": "jay-juniper"
+  },
+  {
+   "date": "2026-06-11",
+   "status": "cancelled",
+   "note": "Pitch closed"
+  },
+  {
+   "date": "2026-06-18",
+   "status": "played",
+   "attendees": [
+    "alex-ash",
+    "ben-birch",
+    "cal-cedar",
+    "dan-dale",
+    "eli-elm",
+    "finn-fir",
+    "gus-glen",
+    "lou-maple",
+    "max-oak",
+    "ray-teak"
+   ],
+   "teams": {
+    "a": {
+     "name": "Bibs",
+     "players": [
+      "alex-ash",
+      "cal-cedar",
+      "dan-dale",
+      "lou-maple",
+      "ray-teak"
+     ]
+    },
+    "b": {
+     "name": "Non-bibs",
+     "players": [
+      "ben-birch",
+      "eli-elm",
+      "finn-fir",
+      "gus-glen",
+      "max-oak"
+     ]
+    }
+   },
+   "result": {
+    "winner": "a",
+    "score": {
+     "a": 8,
+     "b": 9
+    }
+   },
+   "motm": "finn-fir"
+  },
+  {
+   "date": "2026-06-25",
+   "status": "played",
+   "attendees": [
+    "alex-ash",
+    "ben-birch",
+    "cal-cedar",
+    "dan-dale",
+    "eli-elm",
+    "gus-glen",
+    "ian-ivy",
+    "jay-juniper",
+    "lou-maple",
+    "ola-rowan"
+   ],
+   "teams": {
+    "a": {
+     "name": "Bibs",
+     "players": [
+      "dan-dale",
+      "eli-elm",
+      "gus-glen",
+      "jay-juniper",
+      "lou-maple"
+     ]
+    },
+    "b": {
+     "name": "Non-bibs",
+     "players": [
+      "alex-ash",
+      "ben-birch",
+      "cal-cedar",
+      "ian-ivy",
+      "ola-rowan"
+     ]
+    }
+   },
+   "result": {
+    "winner": "draw",
+    "score": {
+     "a": 3,
+     "b": 5
+    }
+   },
+   "motm": "alex-ash"
+  },
+  {
+   "date": "2026-07-02",
+   "status": "played",
+   "attendees": [
+    "alex-ash",
+    "ben-birch",
+    "cal-cedar",
+    "dan-dale",
+    "eli-elm",
+    "finn-fir",
+    "gus-glen",
+    "hal-hazel",
+    "ian-ivy",
+    "jay-juniper",
+    "ola-rowan",
+    "pat-spruce",
+    "ray-teak"
+   ],
+   "teams": {
+    "a": {
+     "name": "Bibs",
+     "players": [
+      "alex-ash",
+      "cal-cedar",
+      "hal-hazel",
+      "ola-rowan",
+      "pat-spruce",
+      "ray-teak"
+     ]
+    },
+    "b": {
+     "name": "Non-bibs",
+     "players": [
+      "ben-birch",
+      "dan-dale",
+      "eli-elm",
+      "finn-fir",
+      "gus-glen",
+      "ian-ivy",
+      "jay-juniper"
+     ]
+    }
+   },
+   "result": {
+    "winner": "a",
+    "score": {
+     "a": 8,
+     "b": 11
+    }
+   },
+   "motm": "eli-elm"
+  },
+  {
+   "date": "2026-07-09",
+   "status": "played",
+   "attendees": [
+    "alex-ash",
+    "ben-birch",
+    "cal-cedar",
+    "dan-dale",
+    "gus-glen",
+    "hal-hazel",
+    "ian-ivy",
+    "kit-larch"
+   ],
+   "teams": {
+    "a": {
+     "name": "Bibs",
+     "players": [
+      "ben-birch",
+      "dan-dale",
+      "gus-glen",
+      "kit-larch"
+     ]
+    },
+    "b": {
+     "name": "Non-bibs",
+     "players": [
+      "alex-ash",
+      "cal-cedar",
+      "hal-hazel",
+      "ian-ivy"
+     ]
+    }
+   },
+   "result": {
+    "winner": "a",
+    "score": {
+     "a": 10,
+     "b": 10
+    }
+   },
+   "motm": "cal-cedar"
+  },
+  {
+   "date": "2026-07-16",
+   "status": "played",
+   "attendees": [
+    "alex-ash",
+    "ben-birch",
+    "cal-cedar",
+    "dan-dale",
+    "eli-elm",
+    "gus-glen",
+    "ian-ivy",
+    "jay-juniper"
+   ],
+   "teams": {
+    "a": {
+     "name": "Bibs",
+     "players": [
+      "ben-birch",
+      "cal-cedar",
+      "ian-ivy",
+      "jay-juniper"
+     ]
+    },
+    "b": {
+     "name": "Non-bibs",
+     "players": [
+      "alex-ash",
+      "dan-dale",
+      "eli-elm",
+      "gus-glen"
+     ]
+    }
+   },
+   "result": {
+    "winner": "a",
+    "score": {
+     "a": 4,
+     "b": 7
+    }
+   },
+   "motm": "ben-birch"
+  },
+  {
+   "date": "2026-07-23",
+   "status": "played",
+   "attendees": [
+    "alex-ash",
+    "dan-dale",
+    "eli-elm",
+    "finn-fir",
+    "hal-hazel",
+    "ian-ivy",
+    "max-oak",
+    "ned-pine"
+   ],
+   "teams": {
+    "a": {
+     "name": "Bibs",
+     "players": [
+      "alex-ash",
+      "finn-fir",
+      "hal-hazel",
+      "ned-pine"
+     ]
+    },
+    "b": {
+     "name": "Non-bibs",
+     "players": [
+      "dan-dale",
+      "eli-elm",
+      "ian-ivy",
+      "max-oak"
+     ]
+    }
+   },
+   "result": {
+    "winner": "b",
+    "score": {
+     "a": 4,
+     "b": 9
+    }
+   },
+   "motm": "ian-ivy"
+  },
+  {
+   "date": "2026-07-30",
+   "status": "played",
+   "attendees": [
+    "alex-ash",
+    "ben-birch",
+    "cal-cedar",
+    "dan-dale",
+    "finn-fir",
+    "gus-glen",
+    "kit-larch",
+    "lou-maple",
+    "max-oak",
+    "ned-pine"
+   ],
+   "teams": {
+    "a": {
+     "name": "Bibs",
+     "players": [
+      "alex-ash",
+      "ben-birch",
+      "dan-dale",
+      "max-oak",
+      "ned-pine"
+     ]
+    },
+    "b": {
+     "name": "Non-bibs",
+     "players": [
+      "cal-cedar",
+      "finn-fir",
+      "gus-glen",
+      "kit-larch",
+      "lou-maple"
+     ]
+    }
+   },
+   "result": {
+    "winner": "a",
+    "score": {
+     "a": 3,
+     "b": 8
+    }
+   },
+   "motm": "gus-glen"
+  },
+  {
+   "date": "2026-08-06",
+   "status": "played",
+   "attendees": [
+    "alex-ash",
+    "ben-birch",
+    "cal-cedar",
+    "dan-dale",
+    "eli-elm",
+    "finn-fir",
+    "gus-glen",
+    "ian-ivy",
+    "jay-juniper",
+    "kit-larch",
+    "ned-pine",
+    "ola-rowan"
+   ],
+   "teams": {
+    "a": {
+     "name": "Bibs",
+     "players": [
+      "alex-ash",
+      "finn-fir",
+      "ian-ivy",
+      "jay-juniper",
+      "kit-larch",
+      "ola-rowan"
+     ]
+    },
+    "b": {
+     "name": "Non-bibs",
+     "players": [
+      "ben-birch",
+      "cal-cedar",
+      "dan-dale",
+      "eli-elm",
+      "gus-glen",
+      "ned-pine"
+     ]
+    }
+   },
+   "result": {
+    "winner": "draw",
+    "score": {
+     "a": 12,
+     "b": 8
+    }
+   },
+   "motm": "dan-dale"
+  },
+  {
+   "date": "2026-08-13",
+   "status": "played",
+   "attendees": [
+    "alex-ash",
+    "cal-cedar",
+    "dan-dale",
+    "eli-elm",
+    "finn-fir",
+    "gus-glen",
+    "ian-ivy",
+    "kit-larch",
+    "ned-pine",
+    "ola-rowan"
+   ],
+   "teams": {
+    "a": {
+     "name": "Bibs",
+     "players": [
+      "alex-ash",
+      "eli-elm",
+      "finn-fir",
+      "ian-ivy",
+      "ned-pine"
+     ]
+    },
+    "b": {
+     "name": "Non-bibs",
+     "players": [
+      "cal-cedar",
+      "dan-dale",
+      "gus-glen",
+      "kit-larch",
+      "ola-rowan"
+     ]
+    }
+   },
+   "result": {
+    "winner": "a",
+    "score": {
+     "a": 4,
+     "b": 9
+    }
+   },
+   "motm": "dan-dale"
+  },
+  {
+   "date": "2026-08-20",
+   "status": "played",
+   "attendees": [
+    "alex-ash",
+    "ben-birch",
+    "cal-cedar",
+    "eli-elm",
+    "gus-glen",
+    "jay-juniper"
+   ],
+   "teams": {
+    "a": {
+     "name": "Bibs",
+     "players": [
+      "alex-ash",
+      "cal-cedar",
+      "jay-juniper"
+     ]
+    },
+    "b": {
+     "name": "Non-bibs",
+     "players": [
+      "ben-birch",
+      "eli-elm",
+      "gus-glen"
+     ]
+    }
+   },
+   "result": {
+    "winner": "draw",
+    "score": {
+     "a": 5,
+     "b": 9
+    }
+   },
+   "motm": "alex-ash"
+  },
+  {
+   "date": "2026-08-27",
+   "status": "played",
+   "attendees": [
+    "alex-ash",
+    "ben-birch",
+    "dan-dale",
+    "eli-elm",
+    "gus-glen",
+    "ian-ivy",
+    "max-oak"
+   ],
+   "teams": {
+    "a": {
+     "name": "Bibs",
+     "players": [
+      "dan-dale",
+      "ian-ivy",
+      "max-oak"
+     ]
+    },
+    "b": {
+     "name": "Non-bibs",
+     "players": [
+      "alex-ash",
+      "ben-birch",
+      "eli-elm",
+      "gus-glen"
+     ]
+    }
+   },
+   "result": {
+    "winner": "b",
+    "score": {
+     "a": 6,
+     "b": 10
+    }
+   },
+   "motm": "eli-elm"
+  },
+  {
+   "date": "2026-09-03",
+   "status": "played",
+   "attendees": [
+    "alex-ash",
+    "ben-birch",
+    "cal-cedar",
+    "dan-dale",
+    "eli-elm",
+    "finn-fir",
+    "gus-glen",
+    "ian-ivy",
+    "kit-larch",
+    "lou-maple",
+    "pat-spruce"
+   ],
+   "teams": {
+    "a": {
+     "name": "Bibs",
+     "players": [
+      "dan-dale",
+      "gus-glen",
+      "ian-ivy",
+      "kit-larch",
+      "lou-maple"
+     ]
+    },
+    "b": {
+     "name": "Non-bibs",
+     "players": [
+      "alex-ash",
+      "ben-birch",
+      "cal-cedar",
+      "eli-elm",
+      "finn-fir",
+      "pat-spruce"
+     ]
+    }
+   },
+   "result": {
+    "winner": "b",
+    "score": {
+     "a": 5,
+     "b": 6
+    }
+   },
+   "motm": "dan-dale"
+  },
+  {
+   "date": "2026-09-10",
+   "status": "played",
+   "attendees": [
+    "alex-ash",
+    "ben-birch",
+    "cal-cedar",
+    "dan-dale",
+    "finn-fir",
+    "gus-glen",
+    "ian-ivy",
+    "lou-maple",
+    "ned-pine"
+   ],
+   "teams": {
+    "a": {
+     "name": "Bibs",
+     "players": [
+      "ben-birch",
+      "dan-dale",
+      "finn-fir",
+      "gus-glen"
+     ]
+    },
+    "b": {
+     "name": "Non-bibs",
+     "players": [
+      "alex-ash",
+      "cal-cedar",
+      "ian-ivy",
+      "lou-maple",
+      "ned-pine"
+     ]
+    }
+   },
+   "result": {
+    "winner": "b",
+    "score": {
+     "a": 11,
+     "b": 11
+    }
+   },
+   "motm": "ben-birch"
+  },
+  {
+   "date": "2026-09-17",
+   "status": "played",
+   "attendees": [
+    "alex-ash",
+    "ben-birch",
+    "cal-cedar",
+    "dan-dale",
+    "eli-elm",
+    "finn-fir",
+    "gus-glen",
+    "hal-hazel",
+    "ian-ivy",
+    "jay-juniper",
+    "max-oak"
+   ],
+   "teams": {
+    "a": {
+     "name": "Bibs",
+     "players": [
+      "eli-elm",
+      "gus-glen",
+      "hal-hazel",
+      "ian-ivy",
+      "max-oak"
+     ]
+    },
+    "b": {
+     "name": "Non-bibs",
+     "players": [
+      "alex-ash",
+      "ben-birch",
+      "cal-cedar",
+      "dan-dale",
+      "finn-fir",
+      "jay-juniper"
+     ]
+    }
+   },
+   "result": {
+    "winner": "a",
+    "score": {
+     "a": 5,
+     "b": 10
+    }
+   },
+   "motm": "hal-hazel"
+  },
+  {
+   "date": "2026-09-24",
+   "status": "played",
+   "attendees": [
+    "alex-ash",
+    "ben-birch",
+    "cal-cedar",
+    "dan-dale",
+    "eli-elm",
+    "finn-fir",
+    "gus-glen",
+    "hal-hazel",
+    "ian-ivy",
+    "jay-juniper",
+    "lou-maple",
+    "max-oak",
+    "ray-teak"
+   ],
+   "teams": {
+    "a": {
+     "name": "Bibs",
+     "players": [
+      "ben-birch",
+      "cal-cedar",
+      "dan-dale",
+      "hal-hazel",
+      "jay-juniper",
+      "ray-teak"
+     ]
+    },
+    "b": {
+     "name": "Non-bibs",
+     "players": [
+      "alex-ash",
+      "eli-elm",
+      "finn-fir",
+      "gus-glen",
+      "ian-ivy",
+      "lou-maple",
+      "max-oak"
+     ]
+    }
+   },
+   "result": {
+    "winner": "a",
+    "score": {
+     "a": 5,
+     "b": 3
+    }
+   },
+   "motm": "hal-hazel"
+  },
+  {
+   "date": "2026-10-01",
+   "status": "cancelled",
+   "note": "Pitch closed"
+  },
+  {
+   "date": "2026-10-08",
+   "status": "cancelled",
+   "note": "Pitch closed"
+  },
+  {
+   "date": "2026-10-15",
+   "status": "played",
+   "attendees": [
+    "alex-ash",
+    "cal-cedar",
+    "dan-dale",
+    "eli-elm",
+    "finn-fir",
+    "gus-glen",
+    "hal-hazel",
+    "kit-larch",
+    "ned-pine"
+   ],
+   "teams": {
+    "a": {
+     "name": "Bibs",
+     "players": [
+      "cal-cedar",
+      "dan-dale",
+      "finn-fir",
+      "kit-larch"
+     ]
+    },
+    "b": {
+     "name": "Non-bibs",
+     "players": [
+      "alex-ash",
+      "eli-elm",
+      "gus-glen",
+      "hal-hazel",
+      "ned-pine"
+     ]
+    }
+   },
+   "result": {
+    "winner": "a",
+    "score": {
+     "a": 6,
+     "b": 4
+    }
+   },
+   "motm": "gus-glen"
+  },
+  {
+   "date": "2026-10-22",
+   "status": "played",
+   "attendees": [
+    "alex-ash",
+    "ben-birch",
+    "cal-cedar",
+    "dan-dale",
+    "finn-fir",
+    "gus-glen",
+    "hal-hazel",
+    "ian-ivy",
+    "lou-maple",
+    "ola-rowan",
+    "ray-teak"
+   ],
+   "teams": {
+    "a": {
+     "name": "Bibs",
+     "players": [
+      "alex-ash",
+      "finn-fir",
+      "hal-hazel",
+      "ian-ivy",
+      "lou-maple"
+     ]
+    },
+    "b": {
+     "name": "Non-bibs",
+     "players": [
+      "ben-birch",
+      "cal-cedar",
+      "dan-dale",
+      "gus-glen",
+      "ola-rowan",
+      "ray-teak"
+     ]
+    }
+   },
+   "result": {
+    "winner": "b",
+    "score": {
+     "a": 11,
+     "b": 3
+    }
+   },
+   "motm": "alex-ash"
+  },
+  {
+   "date": "2026-10-29",
+   "status": "played",
+   "attendees": [
+    "alex-ash",
+    "ben-birch",
+    "cal-cedar",
+    "dan-dale",
+    "eli-elm",
+    "finn-fir",
+    "hal-hazel",
+    "ian-ivy",
+    "jay-juniper",
+    "lou-maple",
+    "max-oak",
+    "ned-pine",
+    "ola-rowan"
+   ],
+   "teams": {
+    "a": {
+     "name": "Bibs",
+     "players": [
+      "cal-cedar",
+      "eli-elm",
+      "ian-ivy",
+      "jay-juniper",
+      "max-oak",
+      "ola-rowan"
+     ]
+    },
+    "b": {
+     "name": "Non-bibs",
+     "players": [
+      "alex-ash",
+      "ben-birch",
+      "dan-dale",
+      "finn-fir",
+      "hal-hazel",
+      "lou-maple",
+      "ned-pine"
+     ]
+    }
+   },
+   "result": {
+    "winner": "a",
+    "score": {
+     "a": 6,
+     "b": 4
+    }
+   },
+   "motm": "max-oak"
+  },
+  {
+   "date": "2026-11-05",
+   "status": "cancelled",
+   "note": "Pitch closed"
+  },
+  {
+   "date": "2026-11-12",
+   "status": "played",
+   "attendees": [
+    "alex-ash",
+    "ben-birch",
+    "cal-cedar",
+    "dan-dale",
+    "eli-elm",
+    "finn-fir",
+    "gus-glen",
+    "ian-ivy",
+    "jay-juniper",
+    "kit-larch",
+    "lou-maple",
+    "max-oak",
+    "ned-pine"
+   ],
+   "teams": {
+    "a": {
+     "name": "Bibs",
+     "players": [
+      "ben-birch",
+      "cal-cedar",
+      "dan-dale",
+      "finn-fir",
+      "lou-maple",
+      "max-oak"
+     ]
+    },
+    "b": {
+     "name": "Non-bibs",
+     "players": [
+      "alex-ash",
+      "eli-elm",
+      "gus-glen",
+      "ian-ivy",
+      "jay-juniper",
+      "kit-larch",
+      "ned-pine"
+     ]
+    }
+   },
+   "result": {
+    "winner": "draw",
+    "score": {
+     "a": 3,
+     "b": 11
+    }
+   },
+   "motm": "kit-larch"
+  },
+  {
+   "date": "2026-11-19",
+   "status": "played",
+   "attendees": [
+    "alex-ash",
+    "ben-birch",
+    "cal-cedar",
+    "dan-dale",
+    "eli-elm",
+    "finn-fir",
+    "ian-ivy",
+    "jay-juniper",
+    "max-oak"
+   ],
+   "teams": {
+    "a": {
+     "name": "Bibs",
+     "players": [
+      "alex-ash",
+      "cal-cedar",
+      "ian-ivy",
+      "max-oak"
+     ]
+    },
+    "b": {
+     "name": "Non-bibs",
+     "players": [
+      "ben-birch",
+      "dan-dale",
+      "eli-elm",
+      "finn-fir",
+      "jay-juniper"
+     ]
+    }
+   },
+   "result": {
+    "winner": "b",
+    "score": {
+     "a": 11,
+     "b": 4
+    }
+   },
+   "motm": "ben-birch"
+  },
+  {
+   "date": "2026-11-26",
+   "status": "played",
+   "attendees": [
+    "alex-ash",
+    "ben-birch",
+    "dan-dale",
+    "finn-fir",
+    "gus-glen",
+    "hal-hazel",
+    "kit-larch",
+    "max-oak"
+   ],
+   "teams": {
+    "a": {
+     "name": "Bibs",
+     "players": [
+      "alex-ash",
+      "ben-birch",
+      "finn-fir",
+      "max-oak"
+     ]
+    },
+    "b": {
+     "name": "Non-bibs",
+     "players": [
+      "dan-dale",
+      "gus-glen",
+      "hal-hazel",
+      "kit-larch"
+     ]
+    }
+   },
+   "result": {
+    "winner": "a",
+    "score": {
+     "a": 10,
+     "b": 10
+    }
+   },
+   "motm": "kit-larch"
+  },
+  {
+   "date": "2026-12-03",
+   "status": "played",
+   "attendees": [
+    "alex-ash",
+    "ben-birch",
+    "dan-dale",
+    "eli-elm",
+    "finn-fir",
+    "ian-ivy",
+    "jay-juniper",
+    "kit-larch",
+    "lou-maple",
+    "ned-pine",
+    "pat-spruce"
+   ],
+   "teams": {
+    "a": {
+     "name": "Bibs",
+     "players": [
+      "alex-ash",
+      "finn-fir",
+      "ian-ivy",
+      "jay-juniper",
+      "ned-pine"
+     ]
+    },
+    "b": {
+     "name": "Non-bibs",
+     "players": [
+      "ben-birch",
+      "dan-dale",
+      "eli-elm",
+      "kit-larch",
+      "lou-maple",
+      "pat-spruce"
+     ]
+    }
+   },
+   "result": {
+    "winner": "b",
+    "score": {
+     "a": 7,
+     "b": 6
+    }
+   },
+   "motm": "finn-fir"
+  },
+  {
+   "date": "2026-12-10",
+   "status": "played",
+   "attendees": [
+    "alex-ash",
+    "ben-birch",
+    "cal-cedar",
+    "dan-dale",
+    "eli-elm",
+    "gus-glen",
+    "hal-hazel",
+    "jay-juniper",
+    "kit-larch"
+   ],
+   "teams": {
+    "a": {
+     "name": "Bibs",
+     "players": [
+      "alex-ash",
+      "ben-birch",
+      "cal-cedar",
+      "jay-juniper"
+     ]
+    },
+    "b": {
+     "name": "Non-bibs",
+     "players": [
+      "dan-dale",
+      "eli-elm",
+      "gus-glen",
+      "hal-hazel",
+      "kit-larch"
+     ]
+    }
+   },
+   "result": {
+    "winner": "draw",
+    "score": {
+     "a": 4,
+     "b": 10
+    }
+   },
+   "motm": "gus-glen"
+  }
+ ],
+ "upcoming": null
+}
