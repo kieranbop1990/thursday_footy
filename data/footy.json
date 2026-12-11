@@ -1225,6 +1225,68 @@
     ],
     "verdict": "Later turned on Sav: spends all year moaning about the skim."
    }
+  ],
+  "lead_tag": "Chief whiner",
+  "tag": "Case"
+ },
+ "brownnose": {
+  "season": "2026",
+  "title": "The King's Court",
+  "about": "Every king needs a court. These are the loyal subjects who cheer the announcements, pay first and defer to the gaffer. Lifted straight from the chat.",
+  "lead_tag": "Chief brown noser",
+  "tag": "Courtier",
+  "rows": [
+   {
+    "who": "Russell",
+    "title": "Bishop of the Admin Court",
+    "count": 3,
+    "quotes": [
+     "I'm all for banter but language like that is too much. I've removed your admin privileges",
+     "(asked what life's like in the cool club) Pretty good tbf"
+    ],
+    "verdict": "Kept his admin powers when Sav and Scott lost theirs. No further questions."
+   },
+   {
+    "who": "Sav",
+    "title": "The Teacher's Pet",
+    "count": 6,
+    "quotes": [
+     "Sent £15 for me, Jack & Lee #Christmas27",
+     "Paid for me & no pass",
+     "I'll put your request in to the Boss and report back"
+    ],
+    "verdict": "First to pay the subs six times. Moans about the skim, then pays into it first."
+   },
+   {
+    "who": "Rich",
+    "title": "The Loyal Squire",
+    "count": 4,
+    "quotes": [
+     "Let's go!",
+     "Cheers for tonight- good game!",
+     "Thanks mate"
+    ],
+    "verdict": "First to cheer whenever KG confirms the game is on."
+   },
+   {
+    "who": "Kris W",
+    "title": "The Polite Pawn",
+    "count": 3,
+    "quotes": [
+     "Thanks Kieran 👍",
+     "Yeah cheers guys! Enjoyed the game! Well played all!"
+    ],
+    "verdict": "Thanked the gaffer by name. A rare and dangerous move."
+   },
+   {
+    "who": "Sam W",
+    "title": "The Royal Deferrer",
+    "count": 1,
+    "quotes": [
+     "Upto the gaffer I think"
+    ],
+    "verdict": "Wouldn't make a call without checking with the king first."
+   }
   ]
  }
 }

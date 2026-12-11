@@ -6,7 +6,7 @@
   <title>East Leake Chess Club</title>
   <meta name="description" content="East Leake Chess Club: Thursday night football. Attendance, results, Man of the Match and pawns called up.">
   <link rel="icon" href="assets/ball.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/styles.css?v=6">
+  <link rel="stylesheet" href="assets/styles.css?v=7">
 </head>
 <body>
   <header class="hero">
@@ -24,6 +24,7 @@
     <a class="tab" href="#motm" data-tab="motm"><span aria-hidden="true">♛</span> Man of the Match</a>
     <a class="tab" href="#pawns" data-tab="pawns"><span aria-hidden="true">♟</span> Pawns called up</a>
     <a class="tab" href="#skim" data-tab="skim"><span aria-hidden="true">💷</span> Moaners of the Skim</a>
+    <a class="tab" href="#court" data-tab="court"><span aria-hidden="true">👑</span> Brown nosers</a>
     <a class="tab" href="#awards" data-tab="awards"><span aria-hidden="true">♝</span> Club awards</a>
     <span class="tab soon" title="Coming soon">Next match</span>
   </nav>
@@ -107,6 +108,17 @@
       </section>
     </div>
 
+    <div class="panel" id="panel-court" hidden>
+      <section class="card">
+        <div class="card-head">
+          <h2>Brown nosers: The King's Court</h2>
+          <p class="muted">Loyalty to the crown, ranked.</p>
+        </div>
+        <p class="note muted" id="court-about"></p>
+        <div id="court-board"></div>
+      </section>
+    </div>
+
     <div class="panel" id="panel-awards" hidden>
       <section class="card">
         <div class="card-head">
@@ -123,6 +135,6 @@
     <p>Updated <span id="updated"></span>. Data lives in <code>data/footy.json</code>. No chess was harmed.</p>
   </footer>
 
-  <script src="assets/app.js?v=6"></script>
+  <script src="assets/app.js?v=7"></script>
 </body>
 </html>

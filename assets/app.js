@@ -121,7 +121,7 @@
   }
 
   // ---------- render ----------
-  var CLEAR = ["stats", "range", "board", "nights", "results-board", "match-log", "motm-board", "pawns", "skim-board", "skim-about", "awards", "awards-source"];
+  var CLEAR = ["stats", "range", "board", "nights", "results-board", "match-log", "motm-board", "pawns", "skim-board", "skim-about", "court-board", "court-about", "awards", "awards-source"];
 
   function render(data) {
     var meta = data.meta || {};
@@ -221,12 +221,13 @@
     });
 
     if (soon) {
-      ["results-board", "motm-board", "pawns", "skim-board"].forEach(function (id) { document.getElementById(id).appendChild(comingSoon()); });
+      ["results-board", "motm-board", "pawns", "skim-board", "court-board"].forEach(function (id) { document.getElementById(id).appendChild(comingSoon()); });
     } else {
       renderResults(data, played, nameOf);
       renderMotm(played, byId);
       renderPawns(played, nameOf);
-      renderSkim(data);
+      renderCases(data.skim, "skim-board", "skim-about", "court-board", "court-about", "No complaints filed", "The skim stands unchallenged this season.");
+      renderCases(data.brownnose, "court-board", "court-about", "The court is empty", "Nobody has sucked up yet this season.");
     }
     renderAwards(data);
   }
@@ -318,21 +319,21 @@
     return empty("Coming soon", "The " + season.label + " season hasn't kicked off yet. The board is set, waiting for the first move.");
   }
 
-  function renderSkim(data) {
-    var k = data.skim;
-    var wrap = document.getElementById("skim-board");
-    if (!k || (season && k.season !== season.id)) { wrap.appendChild(empty("No complaints filed", "The skim stands unchallenged this season.")); return; }
-    document.getElementById("skim-about").textContent = k.about || "";
+  // Highlight-reel sections (Moaners of the Skim, The King's Court): quotes, titles and a verdict.
+  function renderCases(k, boardId, aboutId, emptyTitle, emptyBody) {
+    var wrap = document.getElementById(boardId);
+    if (!k || (season && k.season !== season.id)) { wrap.appendChild(empty(emptyTitle, emptyBody)); return; }
+    document.getElementById(aboutId).textContent = k.about || "";
     var grid = el("div", "whiners");
-    k.rows.slice().sort(function (a, b) { return b.count - a.count; }).forEach(function (x, i) {
+    k.rows.forEach(function (x, i) {
       var c = el("article", "whiner" + (i === 0 ? " lead" : ""));
       var head = el("div", "whiner-head");
-      head.appendChild(el("span", "whiner-tag", i === 0 ? "Chief whiner" : "Case " + (i + 1)));
-      head.appendChild(el("span", "muted", x.count + (x.count === 1 ? " complaint" : " complaints") + " on file"));
+      head.appendChild(el("span", "whiner-tag", i === 0 ? (k.lead_tag || "Number one") : (k.tag || "Case") + " " + (i + 1)));
+      if (x.count) head.appendChild(el("span", "muted", x.count + (x.count === 1 ? " offence" : " offences") + " on file"));
       c.appendChild(head);
       c.appendChild(el("h3", null, x.who));
       if (x.title) c.appendChild(el("p", "whiner-title muted", x.title));
-      (x.quotes || (x.quote ? [x.quote] : [])).forEach(function (q) { c.appendChild(el("blockquote", null, q)); });
+      (x.quotes || []).forEach(function (q) { c.appendChild(el("blockquote", null, q)); });
       if (x.verdict) c.appendChild(el("p", "verdict", "Verdict: " + x.verdict));
       grid.appendChild(c);
     });
