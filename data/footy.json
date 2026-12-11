@@ -1,17 +1,1014 @@
 {
-  "meta": {
-    "title": "Thursday Footy",
-    "updated": "2026-12-11",
-    "season_start": "2025-12-11"
+ "meta": {
+  "title": "Thursday Footy",
+  "updated": "2026-12-11",
+  "season_start": "2025-12-11",
+  "notes": "Disappearing messages wiped most of the chat from mid-January to mid-September 2026, so those Thursdays have no record yet."
+ },
+ "players": [
+  {
+   "id": "kieran",
+   "name": "Kieran",
+   "nickname": "KG"
   },
-  "players": [
-    { "id": "kieran", "name": "Kieran" },
-    { "id": "russell", "name": "Russell" },
-    { "id": "adam-lintin", "name": "Adam Lintin" },
-    { "id": "chris-claypole", "name": "Chris Claypole" },
-    { "id": "aaron-richardson", "name": "Aaron Richardson" },
-    { "id": "aidan", "name": "Aidan" }
-  ],
-  "nights": [],
-  "upcoming": null
+  {
+   "id": "kieran-c",
+   "name": "Kieran C",
+   "nickname": "KC"
+  },
+  {
+   "id": "sav",
+   "name": "Sav"
+  },
+  {
+   "id": "russell",
+   "name": "Russell"
+  },
+  {
+   "id": "lewis",
+   "name": "Lewis J"
+  },
+  {
+   "id": "rich",
+   "name": "Rich"
+  },
+  {
+   "id": "scott-a",
+   "name": "Scott A"
+  },
+  {
+   "id": "chris-p",
+   "name": "Chris P"
+  },
+  {
+   "id": "chris-f",
+   "name": "Chris F"
+  },
+  {
+   "id": "jp",
+   "name": "JP"
+  },
+  {
+   "id": "callum",
+   "name": "Callum",
+   "nickname": "Cal"
+  },
+  {
+   "id": "leigh",
+   "name": "Leigh"
+  },
+  {
+   "id": "lami",
+   "name": "Lami"
+  },
+  {
+   "id": "chee",
+   "name": "Chee"
+  },
+  {
+   "id": "adam",
+   "name": "Adam L"
+  },
+  {
+   "id": "ben-h",
+   "name": "Ben H"
+  },
+  {
+   "id": "ben-y",
+   "name": "Ben Y"
+  },
+  {
+   "id": "robbo",
+   "name": "Stephen R",
+   "nickname": "Robbo"
+  },
+  {
+   "id": "sean",
+   "name": "Sean"
+  },
+  {
+   "id": "mark",
+   "name": "Mark"
+  },
+  {
+   "id": "dave",
+   "name": "Dave N",
+   "nickname": "Disco Dave"
+  },
+  {
+   "id": "aaron",
+   "name": "Aaron R"
+  },
+  {
+   "id": "elijah",
+   "name": "Elijah"
+  },
+  {
+   "id": "ryan",
+   "name": "Ryan"
+  },
+  {
+   "id": "sam-n",
+   "name": "Sam N"
+  },
+  {
+   "id": "sam-w",
+   "name": "Sam W"
+  },
+  {
+   "id": "joe",
+   "name": "Joe"
+  },
+  {
+   "id": "ed",
+   "name": "Ed",
+   "nickname": "Lord Ed"
+  },
+  {
+   "id": "leon",
+   "name": "Leon B"
+  },
+  {
+   "id": "dan",
+   "name": "Dan"
+  },
+  {
+   "id": "aidan",
+   "name": "Aidan"
+  },
+  {
+   "id": "big-lee",
+   "name": "Big Lee"
+  },
+  {
+   "id": "curtis",
+   "name": "Curtis",
+   "nickname": "Curt"
+  },
+  {
+   "id": "phil",
+   "name": "Phil"
+  },
+  {
+   "id": "kev",
+   "name": "Kev W"
+  },
+  {
+   "id": "ben-b",
+   "name": "Ben (Brendan's dad)"
+  }
+ ],
+ "nights": [
+  {
+   "date": "2025-12-11",
+   "status": "played",
+   "attendees": [
+    "aaron",
+    "chee",
+    "elijah",
+    "kieran",
+    "kieran-c",
+    "lami",
+    "leigh",
+    "lewis",
+    "robbo",
+    "russell",
+    "sav",
+    "scott-a"
+   ],
+   "guests": 2,
+   "teams": {
+    "a": {
+     "name": "Skins",
+     "players": [
+      "sav",
+      "guest",
+      "guest",
+      "leigh",
+      "robbo",
+      "lami",
+      "chee"
+     ]
+    },
+    "b": {
+     "name": "Bibs",
+     "players": [
+      "kieran",
+      "kieran-c",
+      "lewis",
+      "russell",
+      "scott-a",
+      "elijah",
+      "aaron"
+     ]
+    }
+   }
+  },
+  {
+   "date": "2025-12-18",
+   "status": "played",
+   "attendees": [
+    "chris-f",
+    "dave",
+    "kieran",
+    "kieran-c",
+    "leigh",
+    "lewis",
+    "mark",
+    "rich",
+    "russell",
+    "sean"
+   ],
+   "guests": 0,
+   "teams": {
+    "a": {
+     "name": "Bibs",
+     "players": [
+      "kieran",
+      "russell",
+      "lewis",
+      "rich",
+      "mark"
+     ]
+    },
+    "b": {
+     "name": "Skins",
+     "players": [
+      "chris-f",
+      "kieran-c",
+      "sean",
+      "leigh",
+      "dave"
+     ]
+    }
+   }
+  },
+  {
+   "date": "2025-12-25",
+   "status": "cancelled",
+   "note": "Christmas Day"
+  },
+  {
+   "date": "2026-01-01",
+   "status": "cancelled",
+   "note": "New Year's Day"
+  },
+  {
+   "date": "2026-01-08",
+   "status": "played",
+   "partial": true,
+   "attendees": [
+    "ben-b",
+    "kev",
+    "kieran",
+    "leigh",
+    "lewis",
+    "mark",
+    "russell",
+    "scott-a"
+   ],
+   "note": "Snow game, no team list survived. Only people who clearly played are counted."
+  },
+  {
+   "date": "2026-01-15",
+   "status": "unknown",
+   "note": "Chat messages from this week were lost to disappearing messages."
+  },
+  {
+   "date": "2026-01-22",
+   "status": "unknown",
+   "note": "Chat messages from this week were lost to disappearing messages."
+  },
+  {
+   "date": "2026-01-29",
+   "status": "unknown",
+   "note": "Chat messages from this week were lost to disappearing messages."
+  },
+  {
+   "date": "2026-02-05",
+   "status": "unknown",
+   "note": "Chat messages from this week were lost to disappearing messages."
+  },
+  {
+   "date": "2026-02-12",
+   "status": "unknown",
+   "note": "Chat messages from this week were lost to disappearing messages."
+  },
+  {
+   "date": "2026-02-19",
+   "status": "unknown",
+   "note": "Chat messages from this week were lost to disappearing messages."
+  },
+  {
+   "date": "2026-02-26",
+   "status": "unknown",
+   "note": "Chat messages from this week were lost to disappearing messages."
+  },
+  {
+   "date": "2026-03-05",
+   "status": "unknown",
+   "note": "Chat messages from this week were lost to disappearing messages."
+  },
+  {
+   "date": "2026-03-12",
+   "status": "unknown",
+   "note": "Chat messages from this week were lost to disappearing messages."
+  },
+  {
+   "date": "2026-03-19",
+   "status": "played",
+   "attendees": [
+    "adam",
+    "ben-h",
+    "chee",
+    "chris-p",
+    "curtis",
+    "elijah",
+    "kev",
+    "kieran",
+    "lewis",
+    "phil",
+    "rich",
+    "russell",
+    "sav",
+    "scott-a"
+   ],
+   "guests": 2,
+   "teams": {
+    "a": {
+     "name": "Bibs",
+     "players": [
+      "sav",
+      "curtis",
+      "guest",
+      "guest",
+      "phil",
+      "scott-a",
+      "elijah",
+      "kev"
+     ]
+    },
+    "b": {
+     "name": "Skins",
+     "players": [
+      "kieran",
+      "russell",
+      "chee",
+      "chris-p",
+      "lewis",
+      "rich",
+      "adam",
+      "ben-h"
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-03-26",
+   "status": "unknown",
+   "note": "Chat messages from this week were lost to disappearing messages."
+  },
+  {
+   "date": "2026-04-02",
+   "status": "unknown",
+   "note": "Chat messages from this week were lost to disappearing messages."
+  },
+  {
+   "date": "2026-04-09",
+   "status": "unknown",
+   "note": "Chat messages from this week were lost to disappearing messages."
+  },
+  {
+   "date": "2026-04-16",
+   "status": "unknown",
+   "note": "Chat messages from this week were lost to disappearing messages."
+  },
+  {
+   "date": "2026-04-23",
+   "status": "unknown",
+   "note": "Chat messages from this week were lost to disappearing messages."
+  },
+  {
+   "date": "2026-04-30",
+   "status": "unknown",
+   "note": "Chat messages from this week were lost to disappearing messages."
+  },
+  {
+   "date": "2026-05-07",
+   "status": "unknown",
+   "note": "Chat messages from this week were lost to disappearing messages."
+  },
+  {
+   "date": "2026-05-14",
+   "status": "unknown",
+   "note": "Chat messages from this week were lost to disappearing messages."
+  },
+  {
+   "date": "2026-05-21",
+   "status": "unknown",
+   "note": "Chat messages from this week were lost to disappearing messages."
+  },
+  {
+   "date": "2026-05-28",
+   "status": "unknown",
+   "note": "Chat messages from this week were lost to disappearing messages."
+  },
+  {
+   "date": "2026-06-04",
+   "status": "unknown",
+   "note": "Chat messages from this week were lost to disappearing messages."
+  },
+  {
+   "date": "2026-06-11",
+   "status": "unknown",
+   "note": "Chat messages from this week were lost to disappearing messages."
+  },
+  {
+   "date": "2026-06-18",
+   "status": "unknown",
+   "note": "Chat messages from this week were lost to disappearing messages."
+  },
+  {
+   "date": "2026-06-25",
+   "status": "unknown",
+   "note": "Chat messages from this week were lost to disappearing messages."
+  },
+  {
+   "date": "2026-07-02",
+   "status": "unknown",
+   "note": "Chat messages from this week were lost to disappearing messages."
+  },
+  {
+   "date": "2026-07-09",
+   "status": "unknown",
+   "note": "Chat messages from this week were lost to disappearing messages."
+  },
+  {
+   "date": "2026-07-16",
+   "status": "unknown",
+   "note": "Chat messages from this week were lost to disappearing messages."
+  },
+  {
+   "date": "2026-07-23",
+   "status": "unknown",
+   "note": "Chat messages from this week were lost to disappearing messages."
+  },
+  {
+   "date": "2026-07-30",
+   "status": "unknown",
+   "note": "Chat messages from this week were lost to disappearing messages."
+  },
+  {
+   "date": "2026-08-06",
+   "status": "unknown",
+   "note": "Chat messages from this week were lost to disappearing messages."
+  },
+  {
+   "date": "2026-08-13",
+   "status": "unknown",
+   "note": "Chat messages from this week were lost to disappearing messages."
+  },
+  {
+   "date": "2026-08-20",
+   "status": "unknown",
+   "note": "Chat messages from this week were lost to disappearing messages."
+  },
+  {
+   "date": "2026-08-27",
+   "status": "unknown",
+   "note": "Chat messages from this week were lost to disappearing messages."
+  },
+  {
+   "date": "2026-09-03",
+   "status": "unknown",
+   "note": "Chat messages from this week were lost to disappearing messages."
+  },
+  {
+   "date": "2026-09-10",
+   "status": "unknown",
+   "note": "Chat messages from this week were lost to disappearing messages."
+  },
+  {
+   "date": "2026-09-17",
+   "status": "played",
+   "attendees": [
+    "adam",
+    "callum",
+    "chris-f",
+    "chris-p",
+    "jp",
+    "kieran",
+    "leigh",
+    "lewis",
+    "rich",
+    "russell",
+    "sam-n",
+    "sav"
+   ],
+   "guests": 0,
+   "teams": {
+    "a": {
+     "name": "Bibs",
+     "players": [
+      "sav",
+      "jp",
+      "callum",
+      "lewis",
+      "rich",
+      "chris-p"
+     ]
+    },
+    "b": {
+     "name": "Skins",
+     "players": [
+      "kieran",
+      "russell",
+      "leigh",
+      "chris-f",
+      "adam",
+      "sam-n"
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-09-24",
+   "status": "played",
+   "attendees": [
+    "adam",
+    "ben-h",
+    "callum",
+    "chee",
+    "chris-p",
+    "jp",
+    "kieran",
+    "kieran-c",
+    "lami",
+    "lewis",
+    "rich",
+    "russell",
+    "ryan",
+    "sam-w",
+    "sav"
+   ],
+   "guests": 1,
+   "teams": {
+    "a": {
+     "name": "Bibs",
+     "players": [
+      "russell",
+      "kieran-c",
+      "callum",
+      "jp",
+      "rich",
+      "chris-p",
+      "guest",
+      "ben-h"
+     ]
+    },
+    "b": {
+     "name": "Skins",
+     "players": [
+      "kieran",
+      "sav",
+      "chee",
+      "ryan",
+      "lewis",
+      "adam",
+      "lami",
+      "sam-w"
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-10-01",
+   "status": "played",
+   "attendees": [
+    "adam",
+    "ben-h",
+    "callum",
+    "chris-p",
+    "jp",
+    "kieran",
+    "kieran-c",
+    "lami",
+    "leigh",
+    "lewis",
+    "ryan",
+    "sam-n",
+    "sav",
+    "scott-a"
+   ],
+   "guests": 2,
+   "teams": {
+    "a": {
+     "name": "Bibs",
+     "players": [
+      "adam",
+      "guest",
+      "guest",
+      "kieran-c",
+      "lami",
+      "leigh",
+      "callum",
+      "sam-n"
+     ]
+    },
+    "b": {
+     "name": "Skins",
+     "players": [
+      "kieran",
+      "sav",
+      "ryan",
+      "lewis",
+      "chris-p",
+      "jp",
+      "scott-a",
+      "ben-h"
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-10-08",
+   "status": "played",
+   "attendees": [
+    "adam",
+    "callum",
+    "chris-p",
+    "jp",
+    "kieran",
+    "lami",
+    "lewis",
+    "rich",
+    "russell",
+    "sav",
+    "scott-a",
+    "sean"
+   ],
+   "guests": 1,
+   "teams": {
+    "a": {
+     "name": "Bibs",
+     "players": [
+      "sean",
+      "russell",
+      "adam",
+      "scott-a",
+      "chris-p",
+      "guest",
+      "lami"
+     ]
+    },
+    "b": {
+     "name": "Skins",
+     "players": [
+      "sav",
+      "kieran",
+      "callum",
+      "jp",
+      "lewis",
+      "rich"
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-10-15",
+   "status": "played",
+   "attendees": [
+    "adam",
+    "ben-h",
+    "callum",
+    "ed",
+    "joe",
+    "jp",
+    "kieran-c",
+    "leigh",
+    "leon",
+    "lewis",
+    "russell",
+    "ryan",
+    "sam-n",
+    "sav",
+    "scott-a",
+    "sean"
+   ],
+   "guests": 2,
+   "teams": {
+    "a": {
+     "name": "Skins",
+     "players": [
+      "sav",
+      "callum",
+      "jp",
+      "joe",
+      "ryan",
+      "russell",
+      "ed",
+      "leigh",
+      "sam-n"
+     ]
+    },
+    "b": {
+     "name": "Bibs",
+     "players": [
+      "lewis",
+      "kieran-c",
+      "ben-h",
+      "guest",
+      "guest",
+      "sean",
+      "leon",
+      "adam",
+      "scott-a"
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-10-22",
+   "status": "cancelled",
+   "note": "No pitch booked"
+  },
+  {
+   "date": "2026-10-29",
+   "status": "played",
+   "attendees": [
+    "chris-p",
+    "joe",
+    "jp",
+    "kieran",
+    "kieran-c",
+    "lami",
+    "leigh",
+    "leon",
+    "lewis",
+    "russell",
+    "sav",
+    "scott-a"
+   ],
+   "guests": 0,
+   "teams": {
+    "a": {
+     "name": "Bibs",
+     "players": [
+      "kieran-c",
+      "lewis",
+      "russell",
+      "leigh",
+      "lami",
+      "leon"
+     ]
+    },
+    "b": {
+     "name": "Skins",
+     "players": [
+      "kieran",
+      "sav",
+      "jp",
+      "joe",
+      "scott-a",
+      "chris-p"
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-11-05",
+   "status": "played",
+   "attendees": [
+    "aaron",
+    "ben-h",
+    "ben-y",
+    "chee",
+    "chris-p",
+    "dan",
+    "joe",
+    "jp",
+    "kieran",
+    "lami",
+    "rich",
+    "robbo",
+    "ryan",
+    "sav"
+   ],
+   "guests": 0,
+   "teams": {
+    "a": {
+     "name": "Bibs",
+     "players": [
+      "sav",
+      "joe",
+      "jp",
+      "lami",
+      "ben-y",
+      "chee",
+      "robbo"
+     ]
+    },
+    "b": {
+     "name": "Skins",
+     "players": [
+      "rich",
+      "kieran",
+      "dan",
+      "ryan",
+      "ben-h",
+      "chris-p",
+      "aaron"
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-11-12",
+   "status": "played",
+   "attendees": [
+    "aaron",
+    "ben-h",
+    "callum",
+    "chee",
+    "chris-p",
+    "ed",
+    "joe",
+    "jp",
+    "kieran",
+    "lami",
+    "leigh",
+    "lewis",
+    "sav"
+   ],
+   "guests": 1,
+   "teams": {
+    "a": {
+     "name": "Bibs",
+     "players": [
+      "kieran",
+      "callum",
+      "jp",
+      "guest",
+      "lewis",
+      "aaron",
+      "chris-p"
+     ]
+    },
+    "b": {
+     "name": "Skins",
+     "players": [
+      "sav",
+      "joe",
+      "ed",
+      "chee",
+      "lami",
+      "leigh",
+      "ben-h"
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-11-19",
+   "status": "played",
+   "attendees": [
+    "adam",
+    "aidan",
+    "ben-h",
+    "chee",
+    "ed",
+    "jp",
+    "kieran",
+    "kieran-c",
+    "lami",
+    "leigh",
+    "rich",
+    "sav",
+    "scott-a",
+    "sean"
+   ],
+   "guests": 0,
+   "teams": {
+    "a": {
+     "name": "Bibs",
+     "players": [
+      "kieran-c",
+      "scott-a",
+      "sean",
+      "chee",
+      "leigh",
+      "ed",
+      "adam"
+     ]
+    },
+    "b": {
+     "name": "Skins",
+     "players": [
+      "kieran",
+      "jp",
+      "aidan",
+      "sav",
+      "lami",
+      "ben-h",
+      "rich"
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-11-26",
+   "status": "played",
+   "attendees": [
+    "adam",
+    "ben-h",
+    "chee",
+    "kieran",
+    "kieran-c",
+    "lami",
+    "lewis",
+    "rich",
+    "sav",
+    "sean"
+   ],
+   "guests": 0,
+   "teams": {
+    "a": {
+     "name": "Skins",
+     "players": [
+      "lewis",
+      "kieran",
+      "kieran-c",
+      "lami",
+      "sean"
+     ]
+    },
+    "b": {
+     "name": "Bibs",
+     "players": [
+      "sav",
+      "chee",
+      "adam",
+      "rich",
+      "ben-h"
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "status": "played",
+   "partial": true,
+   "attendees": [
+    "callum",
+    "jp",
+    "kieran",
+    "rich",
+    "sav"
+   ],
+   "note": "Teams were posted as a photo. 14 played; only 5 are known."
+  },
+  {
+   "date": "2026-12-10",
+   "status": "played",
+   "attendees": [
+    "adam",
+    "aidan",
+    "ben-h",
+    "big-lee",
+    "chris-p",
+    "dave",
+    "jp",
+    "kieran",
+    "kieran-c",
+    "leigh",
+    "sav"
+   ],
+   "guests": 1,
+   "teams": {
+    "a": {
+     "name": "Bibs",
+     "players": [
+      "sav",
+      "jp",
+      "aidan",
+      "big-lee",
+      "guest",
+      "leigh"
+     ]
+    },
+    "b": {
+     "name": "Skins",
+     "players": [
+      "kieran",
+      "kieran-c",
+      "ben-h",
+      "adam",
+      "chris-p",
+      "dave"
+     ]
+    }
+   }
+  }
+ ],
+ "upcoming": null
 }

@@ -45,7 +45,7 @@
       var games = 0, streak = 0, best = 0, run = 0;
       played.forEach(function (n) {
         if ((n.attendees || []).indexOf(p.id) !== -1) { games++; run++; best = Math.max(best, run); }
-        else run = 0;
+        else if (!n.partial) run = 0;
       });
       streak = run;
       return { player: p, games: games, pct: played.length ? games / played.length : 0, streak: streak, best: best };
@@ -63,6 +63,7 @@
     var meta = data.meta || {};
     document.getElementById("updated").textContent = meta.updated ? fmtDate(meta.updated) : "recently";
     document.getElementById("demo-banner").hidden = !demo;
+    if (meta.notes) document.getElementById("notes").textContent = meta.notes;
 
     var t = attendanceTable(data);
     var byId = {};
@@ -72,7 +73,7 @@
     var stats = document.getElementById("stats");
     var totalAppearances = t.played.reduce(function (s, n) { return s + (n.attendees || []).length; }, 0);
     [
-      [t.played.length, "Thursdays played"],
+      [t.played.length, "Thursdays on record"],
       [t.rows.length, "Players used"],
       [t.played.length ? (totalAppearances / t.played.length).toFixed(1) : "0", "Avg turnout"]
     ].forEach(function (s) {
@@ -109,7 +110,7 @@
       var fill = el("i");
       fill.style.width = Math.round(r.pct * 100) + "%";
       bar.appendChild(fill);
-      bar.title = Math.round(r.pct * 100) + "% of Thursdays";
+      bar.title = Math.round(r.pct * 100) + "% of Thursdays on record";
       row.appendChild(bar);
 
       var c = el("div", "count");
@@ -124,17 +125,18 @@
     var detail = document.getElementById("night-detail");
     if (!t.nights.length) grid.appendChild(el("span", "muted", "Nothing logged yet."));
     t.nights.forEach(function (n) {
-      var b = el("button", "night " + n.status);
+      var b = el("button", "night " + n.status + (n.partial ? " partial" : ""));
       b.type = "button";
       var label = fmtDate(n.date, { weekday: "short", day: "numeric", month: "short", year: "numeric" });
       b.setAttribute("aria-label", label);
       var show = function () {
         if (n.status !== "played") {
-          detail.textContent = label + ": no game" + (n.note ? " (" + n.note + ")" : "") + ".";
+          detail.textContent = label + (n.status === "unknown" ? ": no record. " : ": no game. ") + (n.note || "");
           return;
         }
         var names = (n.attendees || []).map(function (id) { return byId[id] ? displayName(byId[id]) : id; });
-        detail.textContent = label + ": " + names.length + " played. " + names.join(", ") + ".";
+        var g = n.guests ? " plus " + n.guests + (n.guests > 1 ? " guests" : " guest") : "";
+        detail.textContent = label + ": " + names.join(", ") + g + "." + (n.partial ? " " + n.note : "");
       };
       b.addEventListener("mouseenter", show);
       b.addEventListener("focus", show);
