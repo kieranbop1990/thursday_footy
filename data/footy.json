@@ -1075,7 +1075,7 @@
  ],
  "upcoming": null,
  "awards": {
-  "source": "Whole group chat since Dec 2023, as a share of each person's messages (min 40 messages).",
+  "source": "Mostly worked out from the whole group chat since Dec 2023, as a share of each person's messages. A couple were settled by committee decree.",
   "list": [
    {
     "icon": "♚",
@@ -1084,13 +1084,19 @@
     "stat": "1,415 messages, 85 polls and 78 reminders to pay your subs"
    },
    {
+    "icon": "♔",
+    "title": "Weekly Hero · The King's Gambit",
+    "who": "Sav",
+    "stat": "Played 14 of 16 Thursdays on record and called up the most pawns (4) to save the game"
+   },
+   {
     "icon": "♟",
     "title": "Grand Moaner",
-    "who": "Robbo",
-    "stat": "Most \"ffs\" and \"fuming\" per message",
+    "who": "JP",
+    "stat": "By decree of the committee. No appeals.",
     "runners_up": [
-     "Scott A",
-     "Russell"
+     "Robbo",
+     "Scott A"
     ]
    },
    {
