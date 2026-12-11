@@ -2,8 +2,22 @@
  "meta": {
   "title": "East Leake Chess Club",
   "updated": "2026-12-11",
-  "season_start": "2025-12-11",
-  "notes": "Disappearing messages wiped most of the chat from mid-January to mid-September 2026, so those Thursdays have no record yet."
+  "seasons": [
+   {
+    "id": "2026",
+    "label": "2026",
+    "start": "2025-12-11",
+    "end": "2026-12-31",
+    "note": "Includes the December 2025 games.",
+    "notes": "Disappearing messages wiped most of the chat from mid-January to mid-September 2026, so those Thursdays have no record yet."
+   },
+   {
+    "id": "2027",
+    "label": "2027",
+    "start": "2027-01-01",
+    "end": "2027-12-31"
+   }
+  ]
  },
  "players": [
   {
@@ -1152,6 +1166,33 @@
     "title": "Chief Correspondent",
     "who": "Russell",
     "stat": "Author of The Weekly Gambit"
+   }
+  ]
+ },
+ "skim": {
+  "season": "2026",
+  "title": "Moaners of the Skim",
+  "about": "The skim: the kitty KG skims off the subs, allegedly funding a Porsche and a Barbados holiday. Ranked by digs at the skim in the chat (Sep to Dec 2026). The accused is not eligible.",
+  "rows": [
+   {
+    "who": "JP",
+    "count": 9,
+    "quote": "SkimLord"
+   },
+   {
+    "who": "Sav",
+    "count": 3,
+    "quote": "There's got to be a grand in this Monzo skim account"
+   },
+   {
+    "who": "Lewis J",
+    "count": 1,
+    "quote": "Before we allocate the skim?"
+   },
+   {
+    "who": "Robbo",
+    "count": 1,
+    "quote": "Spends all year moaning about the skim…"
    }
   ]
  }

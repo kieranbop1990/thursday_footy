@@ -23,9 +23,16 @@
     <a class="tab" href="#results" data-tab="results"><span aria-hidden="true">♜</span> Results</a>
     <a class="tab" href="#motm" data-tab="motm"><span aria-hidden="true">♛</span> Man of the Match</a>
     <a class="tab" href="#pawns" data-tab="pawns"><span aria-hidden="true">♟</span> Pawns called up</a>
+    <a class="tab" href="#skim" data-tab="skim"><span aria-hidden="true">💷</span> Moaners of the Skim</a>
     <a class="tab" href="#awards" data-tab="awards"><span aria-hidden="true">♝</span> Club awards</a>
     <span class="tab soon" title="Coming soon">Next match</span>
   </nav>
+
+  <div class="wrap season-bar">
+    <label for="season">Season</label>
+    <select id="season"></select>
+    <span class="muted" id="season-note"></span>
+  </div>
 
   <main class="wrap">
     <p class="banner" id="demo-banner" hidden>Showing made-up demo data. <a href="./">See the real thing</a>.</p>
@@ -89,10 +96,21 @@
         <div id="pawns"></div>
       </section>
     </div>
+    <div class="panel" id="panel-skim" hidden>
+      <section class="card">
+        <div class="card-head">
+          <h2>Moaners of the Skim</h2>
+          <p class="muted">An official inquiry into the subs kitty.</p>
+        </div>
+        <p class="note muted" id="skim-about"></p>
+        <div id="skim-board"></div>
+      </section>
+    </div>
+
     <div class="panel" id="panel-awards" hidden>
       <section class="card">
         <div class="card-head">
-          <h2>Club awards</h2>
+          <h2>Club awards <small class="muted">· all-time</small></h2>
           <p class="muted">Handed out by the committee, based on what you lot type.</p>
         </div>
         <p class="note muted" id="awards-source"></p>

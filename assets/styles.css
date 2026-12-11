@@ -198,3 +198,8 @@ h3 { font-size: 0.95rem; margin: 20px 0 6px; }
 .award-who { font-size: 1.25rem; font-weight: 700; margin: 0 0 6px; }
 .award p { margin: 0 0 4px; font-size: 0.88rem; }
 .runners { font-size: 0.8rem !important; }
+
+.season-bar { display: flex; align-items: center; gap: 10px; margin-top: 12px; font-size: 0.9rem; flex-wrap: wrap; }
+.season-bar label { font-weight: 600; }
+.season-bar select { font: inherit; padding: 6px 10px; border-radius: 8px; border: 1px solid var(--bar-bg); background: var(--card); color: var(--ink); }
+.quote { font-style: italic; }

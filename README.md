@@ -14,7 +14,8 @@ Everything on the site comes from this one file.
 
 ```jsonc
 {
-  "meta": { "title": "Thursday Footy", "updated": "2026-12-11", "season_start": "2025-12-11" },
+  "meta": { "title": "East Leake Chess Club", "updated": "2026-12-11",
+            "seasons": [{ "id": "2026", "label": "2026", "start": "2025-12-11", "end": "2026-12-31" }] },
   "players": [
     { "id": "kieran", "name": "Kieran", "nickname": "Kez" }   // nickname optional
   ],
