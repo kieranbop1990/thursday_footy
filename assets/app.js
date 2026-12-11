@@ -323,14 +323,20 @@
     var wrap = document.getElementById("skim-board");
     if (!k || (season && k.season !== season.id)) { wrap.appendChild(empty("No complaints filed", "The skim stands unchallenged this season.")); return; }
     document.getElementById("skim-about").textContent = k.about || "";
-    var rows = rankBy(k.rows.map(function (x) { return { player: { name: x.who }, count: x.count, quote: x.quote }; })
-      .sort(function (a, b) { return b.count - a.count; }), function (r) { return r.count; });
-    var max = rows[0].count;
-    rows.forEach(function (r) {
-      var d = row(r, r.quote ? "\u201C" + r.quote + "\u201D" : "", r.count / max, r.count, r.count === 1 ? "moan" : "moans");
-      d.querySelector("small").className = "quote muted";
-      wrap.appendChild(d);
+    var grid = el("div", "whiners");
+    k.rows.slice().sort(function (a, b) { return b.count - a.count; }).forEach(function (x, i) {
+      var c = el("article", "whiner" + (i === 0 ? " lead" : ""));
+      var head = el("div", "whiner-head");
+      head.appendChild(el("span", "whiner-tag", i === 0 ? "Chief whiner" : "Case " + (i + 1)));
+      head.appendChild(el("span", "muted", x.count + (x.count === 1 ? " complaint" : " complaints") + " on file"));
+      c.appendChild(head);
+      c.appendChild(el("h3", null, x.who));
+      if (x.title) c.appendChild(el("p", "whiner-title muted", x.title));
+      (x.quotes || (x.quote ? [x.quote] : [])).forEach(function (q) { c.appendChild(el("blockquote", null, q)); });
+      if (x.verdict) c.appendChild(el("p", "verdict", "Verdict: " + x.verdict));
+      grid.appendChild(c);
     });
+    wrap.appendChild(grid);
   }
 
   function renderAwards(data) {

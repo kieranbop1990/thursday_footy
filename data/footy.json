@@ -1172,37 +1172,58 @@
  "skim": {
   "season": "2026",
   "title": "Moaners of the Skim",
-  "about": "An official inquiry into complaints of overpaying. Every moan about subs, the pot, refunds and where the money goes, counted from the chat (mostly Sep to Dec 2026, plus one older case). The treasurer is not eligible.",
+  "about": "The case files. Every week the subs go in, and every week someone is convinced they've been robbed. The treasurer denies everything.",
   "rows": [
    {
     "who": "JP",
+    "title": "The Prosecutor",
     "count": 13,
-    "quote": "KG owes me £1.63"
+    "quotes": [
+     "KG owes me £1.63",
+     "It's like being Zimbabwean president… 3 years in office and retire on the embezzlement",
+     "Yh I thought I saw you in Sandals resort flashing Skim & Skin",
+     "SkimLord"
+    ],
+    "verdict": "Still pursuing £1.63. With interest."
    },
    {
     "who": "Sav",
+    "title": "The Forensic Accountant",
     "count": 7,
-    "quote": "We had 18 on a £35 pitch"
+    "quotes": [
+     "We had 18 on a £35 pitch",
+     "There's got to be a grand in this Monzo skim account",
+     "On a pitch that cost 80. Not 35. And a debt list of £150"
+    ],
+    "verdict": "Moans all year, then sends £15 for him, Jack & Lee with #Christmas27 on it."
    },
    {
     "who": "Russell",
+    "title": "The Quiet Auditor",
     "count": 2,
-    "quote": "Ah so we only paid double then"
+    "quotes": [
+     "Ah so we only paid double then 😂",
+     "Pay 3 years get the 4th one free"
+    ],
+    "verdict": "Been dying to tell you that for ages."
    },
    {
     "who": "Chris F",
+    "title": "The Cold Case",
     "count": 2,
-    "quote": "Seems expensive, there was loads of us?"
+    "quotes": [
+     "Seems expensive, there was loads of us?"
+    ],
+    "verdict": "Asked the question back in 2025. Never got an answer."
    },
    {
     "who": "Robbo",
+    "title": "Witness for the Defence",
     "count": 1,
-    "quote": "That pot"
-   },
-   {
-    "who": "Lewis J",
-    "count": 1,
-    "quote": "Robbo's gonna get all the refunds"
+    "quotes": [
+     "That pot 😂"
+    ],
+    "verdict": "Later turned on Sav: spends all year moaning about the skim."
    }
   ]
  }

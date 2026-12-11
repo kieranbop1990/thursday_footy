@@ -203,3 +203,16 @@ h3 { font-size: 0.95rem; margin: 20px 0 6px; }
 .season-bar label { font-weight: 600; }
 .season-bar select { font: inherit; padding: 6px 10px; border-radius: 8px; border: 1px solid var(--bar-bg); background: var(--card); color: var(--ink); }
 .quote { font-style: italic; }
+
+.whiners { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }
+.whiner { border: 1px solid var(--bar-bg); border-radius: 12px; padding: 16px; }
+.whiner.lead { grid-column: 1 / -1; border-color: var(--gold); background: linear-gradient(135deg, rgba(232,185,35,0.12), transparent 60%); }
+.whiner-head { display: flex; justify-content: space-between; gap: 8px; font-size: 0.75rem; }
+.whiner-tag { text-transform: uppercase; letter-spacing: 0.08em; font-weight: 700; color: var(--bar); }
+.whiner.lead .whiner-tag { color: #a07800; }
+.whiner h3 { margin: 8px 0 0; font-size: 1.4rem; }
+.whiner.lead h3 { font-size: 1.8rem; }
+.whiner-title { margin: 0 0 10px; font-size: 0.85rem; }
+.whiner blockquote { margin: 8px 0; padding: 8px 12px; border-left: 3px solid var(--bar); background: var(--bar-bg); border-radius: 0 8px 8px 0; font-style: italic; }
+.whiner blockquote::before { content: "\201C"; } .whiner blockquote::after { content: "\201D"; }
+.verdict { margin: 10px 0 0; font-size: 0.85rem; font-weight: 600; }
