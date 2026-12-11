@@ -46,6 +46,6 @@ python3 tools/parse_chat.py ~/Downloads/_chat.txt --apply  # also updates data/f
 ```
 
 Put name mappings in `private/aliases.json` (git-ignored, so phone numbers stay
-off the site), for example `{"Adz": "adam-lintin", "+44 7xxx xxxxxx": "russell"}`.
+off the site), for example `{"Gaffer": "kieran", "+44 7xxx xxxxxx": "some-player"}`.
 Unresolved names are listed in `private/unknown_names.json`. Use `--us-dates`
 if the export's dates are month/day.
