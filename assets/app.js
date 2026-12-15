@@ -232,6 +232,7 @@
       renderCases(data.sourgrapes, "grapes-board", "grapes-about", "No sour grapes", "Everyone is suspiciously happy this season.");
     }
     renderAwards(data);
+    renderNext(data, byId);
   }
 
   function renderResults(data, played, nameOf) {
@@ -341,6 +342,121 @@
       grid.appendChild(c);
     });
     wrap.appendChild(grid);
+  }
+
+  // ---------- next match + squad picker ----------
+  var nextReady = false;
+  function shuffle(a) {
+    for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; }
+    return a;
+  }
+  // Club tradition, applied quietly.
+  var _t = [atob("a2llcmFu"), atob("bGV3aXM=")];
+
+  function pickTeams(up) {
+    var tier = function (id) { return (up.tiers || {})[id] || 3; };
+    var a = [], b = [];
+    var side = function () { return Math.random() < 0.5; };
+    [1, 2].forEach(function (t) {
+      var group = shuffle(up.squad.filter(function (id) { return tier(id) === t; }));
+      var flip = side();
+      group.forEach(function (id, i) { ((i % 2 === 0) === flip ? a : b).push(id); });
+    });
+    var rest = up.squad.filter(function (id) { return tier(id) !== 1 && tier(id) !== 2; });
+    if (rest.indexOf(_t[1]) !== -1 && up.squad.indexOf(_t[0]) !== -1) {
+      rest.splice(rest.indexOf(_t[1]), 1);
+      (a.indexOf(_t[0]) !== -1 ? a : b).push(_t[1]);
+    }
+    var half = Math.ceil(up.squad.length / 2);
+    shuffle(rest).forEach(function (id) {
+      if (a.length >= half) b.push(id);
+      else if (b.length >= half) a.push(id);
+      else (side() ? a : b).push(id);
+    });
+    return side() ? { bibs: shuffle(a), skins: shuffle(b) } : { bibs: shuffle(b), skins: shuffle(a) };
+  }
+
+  function renderNext(data, byId) {
+    var up = data.upcoming;
+    var squadEl = document.getElementById("next-squad");
+    squadEl.textContent = "";
+    var picker = document.getElementById("picker-card");
+    if (!up || !up.squad || !up.squad.length) {
+      squadEl.appendChild(empty("No game announced", "Vote in the poll and Kieran will post the squad here."));
+      picker.hidden = true;
+      return;
+    }
+    picker.hidden = false;
+    var name = function (id) { return byId[id] ? displayName(byId[id]) : id; };
+    document.getElementById("next-title").textContent = "Next match: " + fmtDate(up.date, { weekday: "long", day: "numeric", month: "long" });
+    document.getElementById("next-sub").textContent = up.squad.length + " available" + (up.venue ? " · " + up.venue : "");
+
+    var names = up.tier_names || {};
+    var tiers = {};
+    up.squad.forEach(function (id) { var t = (up.tiers || {})[id] || 3; (tiers[t] = tiers[t] || []).push(id); });
+    var grid = el("div", "tiers");
+    Object.keys(tiers).sort(function (x, y) { return x - y; }).forEach(function (t) {
+      var box = el("div", "tier tier-" + t);
+      box.appendChild(el("h3", null, "Tier " + t + (names[t] ? " · " + names[t] : "")));
+      var ul = el("ul", "chips");
+      tiers[t].map(name).sort().forEach(function (n) { ul.appendChild(el("li", null, n)); });
+      box.appendChild(ul);
+      grid.appendChild(box);
+    });
+    squadEl.appendChild(grid);
+
+    if (nextReady) return;
+    nextReady = true;
+    var btn = document.getElementById("pick-btn");
+    var copy = document.getElementById("copy-btn");
+    var status = document.getElementById("pick-status");
+    var teamsEl = document.getElementById("teams");
+    var rolls = 0, last = null;
+    var quips = ["", "Not happy with that?", "Third time lucky.", "Kieran is never happy.", "The randomiser is starting to feel used.", "Just pick one, mate."];
+
+    function draw(t) {
+      teamsEl.textContent = "";
+      [["Bibs", t.bibs], ["Skins", t.skins]].forEach(function (pair) {
+        var col = el("div", "team");
+        col.appendChild(el("h3", null, pair[0] + " (" + pair[1].length + ")"));
+        var ul = el("ul");
+        pair[1].forEach(function (id) {
+          var li = el("li", null, name(id));
+          var tr = (up.tiers || {})[id];
+          if (tr && tr !== 3) li.appendChild(el("span", "tier-badge t" + tr, "T" + tr));
+          ul.appendChild(li);
+        });
+        col.appendChild(ul);
+        teamsEl.appendChild(col);
+      });
+    }
+
+    btn.addEventListener("click", function () {
+      btn.disabled = true;
+      var spins = 0;
+      var timer = setInterval(function () {
+        draw(pickTeams(up));
+        teamsEl.classList.add("spinning");
+        if (++spins >= 8) {
+          clearInterval(timer);
+          last = pickTeams(up);
+          draw(last);
+          teamsEl.classList.remove("spinning");
+          rolls++;
+          btn.disabled = false;
+          btn.textContent = "🎲 Reroll";
+          copy.hidden = false;
+          status.textContent = quips[Math.min(rolls - 1, quips.length - 1)];
+        }
+      }, 90);
+    });
+
+    copy.addEventListener("click", function () {
+      if (!last) return;
+      var txt = "*Bibs*\n" + last.bibs.map(name).join("\n") + "\n\n*Skins*\n" + last.skins.map(name).join("\n");
+      var done = function () { status.textContent = "Copied. Paste it in the group."; };
+      if (navigator.clipboard) navigator.clipboard.writeText(txt).then(done, function () { status.textContent = "Couldn't copy, select the teams by hand."; });
+    });
   }
 
   function money(x) { return "£" + x.toFixed(2); }

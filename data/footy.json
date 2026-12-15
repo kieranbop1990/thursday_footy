@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "East Leake Chess Club",
-  "updated": "2026-12-11",
+  "updated": "2026-12-15",
   "seasons": [
    {
     "id": "2026",
@@ -1089,7 +1089,43 @@
    "motm": "dave"
   }
  ],
- "upcoming": null,
+ "upcoming": {
+  "date": "2026-12-16",
+  "note": "16 available",
+  "squad": [
+   "scott-a",
+   "sean",
+   "chris-p",
+   "sav",
+   "callum",
+   "jp",
+   "elijah",
+   "ben-h",
+   "leigh",
+   "aidan",
+   "adam",
+   "lami",
+   "kieran",
+   "chee",
+   "lewis",
+   "rich"
+  ],
+  "tiers": {
+   "kieran": 1,
+   "sav": 1,
+   "adam": 2,
+   "chee": 2,
+   "scott-a": 7,
+   "rich": 7
+  },
+  "tier_names": {
+   "1": "Grandmasters",
+   "2": "Bishops",
+   "3": "Pawns",
+   "7": "Pond life"
+  },
+  "teams": null
+ },
  "awards": {
   "source": "Mostly worked out from the whole group chat since Dec 2023, as a share of each person's messages. A couple were settled by committee decree.",
   "list": [

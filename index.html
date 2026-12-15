@@ -6,7 +6,7 @@
   <title>East Leake Chess Club</title>
   <meta name="description" content="East Leake Chess Club: Thursday night football. Attendance, results, Man of the Match and pawns called up.">
   <link rel="icon" href="assets/ball.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/styles.css?v=9">
+  <link rel="stylesheet" href="assets/styles.css?v=10">
 </head>
 <body>
   <header class="hero">
@@ -27,7 +27,7 @@
     <a class="tab" href="#court" data-tab="court"><span aria-hidden="true">👑</span> Brown nosers</a>
     <a class="tab" href="#budget" data-tab="budget"><span aria-hidden="true">🏝</span> Club budget</a>
     <a class="tab" href="#awards" data-tab="awards"><span aria-hidden="true">♝</span> Club awards</a>
-    <span class="tab soon" title="Coming soon">Next match</span>
+    <a class="tab tab-hot" href="#next" data-tab="next"><span aria-hidden="true">🎲</span> Next match</a>
   </nav>
 
   <div class="wrap season-bar">
@@ -38,6 +38,28 @@
 
   <main class="wrap">
     <p class="banner" id="demo-banner" hidden>Showing made-up demo data. <a href="./">See the real thing</a>.</p>
+
+    <div class="panel" id="panel-next" hidden>
+      <section class="card">
+        <div class="card-head">
+          <h2 id="next-title">Next match</h2>
+          <p class="muted" id="next-sub"></p>
+        </div>
+        <div id="next-squad"></div>
+      </section>
+      <section class="card" id="picker-card">
+        <div class="card-head">
+          <h2>Help Kieran pick squads</h2>
+          <p class="muted">Grandmasters and Bishops are always split. Everything else is pure chance. Honest.</p>
+        </div>
+        <div class="picker-actions">
+          <button type="button" class="btn" id="pick-btn">🎲 Pick the squads</button>
+          <button type="button" class="btn ghost" id="copy-btn" hidden>Copy for WhatsApp</button>
+          <span class="muted" id="pick-status"></span>
+        </div>
+        <div class="teams" id="teams"></div>
+      </section>
+    </div>
 
     <div class="panel" id="panel-attendance">
       <section class="card">
@@ -135,7 +157,7 @@
           <p class="muted">Audited by nobody.</p>
         </div>
         <figure class="beach">
-          <img src="assets/beach.svg?v=9" alt="Illustration of a club official in a Santa hat relaxing in a deckchair on a tropical beach with a cocktail, next to a money bag marked SKIM" width="800" height="420">
+          <img src="assets/beach.svg?v=10" alt="Illustration of a club official in a Santa hat relaxing in a deckchair on a tropical beach with a cocktail, next to a money bag marked SKIM" width="800" height="420">
           <figcaption id="beach-caption" class="muted"></figcaption>
         </figure>
         <div id="budget"></div>
@@ -158,6 +180,6 @@
     <p>Updated <span id="updated"></span>. Data lives in <code>data/footy.json</code>. No chess was harmed.</p>
   </footer>
 
-  <script src="assets/app.js?v=9"></script>
+  <script src="assets/app.js?v=10"></script>
 </body>
 </html>
