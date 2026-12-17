@@ -250,3 +250,13 @@ h3 { font-size: 0.95rem; margin: 20px 0 6px; }
 .tier-badge.t1 { background: var(--gold); color: #3b2c00; }
 .tier-badge.t7 { background: #8b5e3c; color: #fff; }
 @media (max-width: 520px) { .teams { grid-template-columns: 1fr; } }
+
+.pitches { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.lineup h3 { margin: 0 0 8px; }
+.pitch { border-radius: 12px; padding: 14px 8px; display: flex; flex-direction: column; gap: 14px;
+  background: repeating-linear-gradient(0deg, var(--pitch) 0 36px, var(--pitch-2) 36px 72px); border: 2px solid rgba(255,255,255,0.4); }
+.prow { display: flex; justify-content: space-around; gap: 4px; }
+.dot { background: #fff; color: #142019; border-radius: 999px; padding: 4px 9px; font-size: 0.82rem; font-weight: 600; white-space: nowrap; box-shadow: 0 1px 2px rgba(0,0,0,0.3); }
+.pitch-a .dot { background: #ffe86b; }
+.dot.gk { background: var(--accent); }
+@media (max-width: 640px) { .pitches { grid-template-columns: 1fr; } .dot { font-size: 0.75rem; padding: 3px 7px; } }

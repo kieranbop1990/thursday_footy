@@ -391,6 +391,22 @@
     document.getElementById("next-title").textContent = "Next match: " + fmtDate(up.date, { weekday: "long", day: "numeric", month: "long" });
     document.getElementById("next-sub").textContent = up.squad.length + " available" + (up.venue ? " · " + up.venue : "");
 
+    if (up.teams) {
+      var fixed = el("div", "teams");
+      ["a", "b"].forEach(function (side, i) {
+        var col = el("div", "team");
+        col.appendChild(el("h3", null, up.teams[side].name + " (" + up.teams[side].players.length + ")"));
+        var ul = el("ul");
+        up.teams[side].players.forEach(function (id) { ul.appendChild(el("li", null, name(id))); });
+        col.appendChild(ul);
+        fixed.appendChild(col);
+      });
+      squadEl.appendChild(fixed);
+      document.getElementById("next-sub").textContent = up.squad.length + " players · " + (up.note || "");
+      document.getElementById("picker-card").hidden = true;
+      renderLineups(up, name);
+      return;
+    }
     var names = up.tier_names || {};
     var tiers = {};
     up.squad.forEach(function (id) { var t = (up.tiers || {})[id] || 3; (tiers[t] = tiers[t] || []).push(id); });
@@ -404,6 +420,7 @@
       grid.appendChild(box);
     });
     squadEl.appendChild(grid);
+    renderLineups(up, name);
 
     if (nextReady) return;
     nextReady = true;
@@ -456,6 +473,87 @@
       var txt = "*Bibs*\n" + last.bibs.map(name).join("\n") + "\n\n*Skins*\n" + last.skins.map(name).join("\n");
       var done = function () { status.textContent = "Copied. Paste it in the group."; };
       if (navigator.clipboard) navigator.clipboard.writeText(txt).then(done, function () { status.textContent = "Couldn't copy, select the teams by hand."; });
+    });
+  }
+
+  var FORMATIONS = [[4, 4, 2], [4, 3, 3], [3, 5, 2], [4, 2, 3, 1], [3, 4, 3], [5, 3, 2], [4, 1, 2, 1, 2]];
+  var ROW_NAMES = { 0: "DEF", last: "ATT" };
+  var lineupReady = false;
+
+  function makeLineup(players, keepers) {
+    var gk = players.filter(function (id) { return keepers.indexOf(id) !== -1; })[0];
+    var out = shuffle(players.filter(function (id) { return id !== gk; }));
+    if (!gk) gk = out.shift();
+    var fits = FORMATIONS.filter(function (f) { return f.reduce(function (a, b) { return a + b; }, 0) === out.length; });
+    var f = fits.length ? fits[Math.floor(Math.random() * fits.length)] : [out.length];
+    var rows = [], i = 0;
+    f.forEach(function (n) { rows.push(out.slice(i, i + n)); i += n; });
+    return { gk: gk, formation: f.join("-"), rows: rows };
+  }
+
+  function renderLineups(up, name) {
+    var card = document.getElementById("lineup-card");
+    if (!up.teams) { card.hidden = true; return; }
+    card.hidden = false;
+    var keepers = up.keepers || [];
+    var pitches = document.getElementById("pitches");
+    var last = null;
+
+    function draw(ls) {
+      pitches.textContent = "";
+      ["a", "b"].forEach(function (side) {
+        var t = up.teams[side], l = ls[side];
+        var wrap = el("div", "lineup");
+        wrap.appendChild(el("h3", null, t.name + " · " + l.formation));
+        var pitch = el("div", "pitch pitch-" + side);
+        l.rows.slice().reverse().forEach(function (r) {
+          var row = el("div", "prow");
+          r.forEach(function (id) { row.appendChild(el("span", "dot", name(id))); });
+          pitch.appendChild(row);
+        });
+        var g = el("div", "prow");
+        g.appendChild(el("span", "dot gk", name(l.gk) + " 🧤"));
+        pitch.appendChild(g);
+        wrap.appendChild(pitch);
+        pitches.appendChild(wrap);
+      });
+    }
+    function roll() {
+      return { a: makeLineup(up.teams.a.players, keepers), b: makeLineup(up.teams.b.players, keepers) };
+    }
+    draw(roll());
+    if (lineupReady) return;
+    lineupReady = true;
+    var btn = document.getElementById("lineup-btn");
+    var copy = document.getElementById("lineup-copy");
+    var status = document.getElementById("lineup-status");
+    btn.addEventListener("click", function () {
+      btn.disabled = true;
+      var n = 0;
+      var timer = setInterval(function () {
+        draw(roll());
+        if (++n >= 8) {
+          clearInterval(timer);
+          last = roll();
+          draw(last);
+          btn.disabled = false;
+          copy.hidden = false;
+          status.textContent = "Lineups locked. Ish.";
+        }
+      }, 90);
+    });
+    copy.addEventListener("click", function () {
+      if (!last) return;
+      var txt = ["a", "b"].map(function (side) {
+        var l = last[side];
+        var lines = ["*" + up.teams[side].name + "* (" + l.formation + ")", "GK: " + name(l.gk)];
+        l.rows.forEach(function (r, i) {
+          var label = i === 0 ? "DEF" : i === l.rows.length - 1 ? "ATT" : "MID";
+          lines.push(label + ": " + r.map(name).join(", "));
+        });
+        return lines.join("\n");
+      }).join("\n\n");
+      if (navigator.clipboard) navigator.clipboard.writeText(txt).then(function () { status.textContent = "Copied. Paste it in the group."; });
     });
   }
 

@@ -6,7 +6,7 @@
   <title>East Leake Chess Club</title>
   <meta name="description" content="East Leake Chess Club: Thursday night football. Attendance, results, Man of the Match and pawns called up.">
   <link rel="icon" href="assets/ball.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/styles.css?v=10">
+  <link rel="stylesheet" href="assets/styles.css?v=11">
 </head>
 <body>
   <header class="hero">
@@ -47,6 +47,19 @@
         </div>
         <div id="next-squad"></div>
       </section>
+      <section class="card" id="lineup-card" hidden>
+        <div class="card-head">
+          <h2>Lineup randomiser</h2>
+          <p class="muted">11-a-side. Formation and positions drawn at random. The keepers are not up for negotiation.</p>
+        </div>
+        <div class="picker-actions">
+          <button type="button" class="btn" id="lineup-btn">🎲 Randomise lineups</button>
+          <button type="button" class="btn ghost" id="lineup-copy" hidden>Copy for WhatsApp</button>
+          <span class="muted" id="lineup-status"></span>
+        </div>
+        <div class="pitches" id="pitches"></div>
+      </section>
+
       <section class="card" id="picker-card">
         <div class="card-head">
           <h2>Help Kieran pick squads</h2>
@@ -157,7 +170,7 @@
           <p class="muted">Audited by nobody.</p>
         </div>
         <figure class="beach">
-          <img src="assets/beach.svg?v=10" alt="Illustration of a club official in a Santa hat relaxing in a deckchair on a tropical beach with a cocktail, next to a money bag marked SKIM" width="800" height="420">
+          <img src="assets/beach.svg?v=11" alt="Illustration of a club official in a Santa hat relaxing in a deckchair on a tropical beach with a cocktail, next to a money bag marked SKIM" width="800" height="420">
           <figcaption id="beach-caption" class="muted"></figcaption>
         </figure>
         <div id="budget"></div>
@@ -180,6 +193,6 @@
     <p>Updated <span id="updated"></span>. Data lives in <code>data/footy.json</code>. No chess was harmed.</p>
   </footer>
 
-  <script src="assets/app.js?v=10"></script>
+  <script src="assets/app.js?v=11"></script>
 </body>
 </html>

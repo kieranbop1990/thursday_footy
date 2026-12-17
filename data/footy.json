@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "East Leake Chess Club",
-  "updated": "2026-12-15",
+  "updated": "2026-12-17",
   "seasons": [
    {
     "id": "2026",
@@ -1090,25 +1090,31 @@
   }
  ],
  "upcoming": {
-  "date": "2026-12-16",
-  "note": "16 available",
+  "date": "2026-12-17",
+  "note": "11-a-side",
   "squad": [
-   "scott-a",
-   "sean",
-   "chris-p",
-   "sav",
-   "callum",
-   "jp",
-   "elijah",
-   "ben-h",
-   "leigh",
-   "aidan",
-   "adam",
-   "lami",
-   "kieran",
-   "chee",
    "lewis",
-   "rich"
+   "jp",
+   "callum",
+   "sav",
+   "joe",
+   "rich",
+   "sean",
+   "lami",
+   "aidan",
+   "chee",
+   "ben-y",
+   "kieran-c",
+   "kieran",
+   "robbo",
+   "leigh",
+   "elijah",
+   "scott-a",
+   "ben-h",
+   "adam",
+   "ryan",
+   "chris-p",
+   "leon"
   ],
   "tiers": {
    "kieran": 1,
@@ -1124,7 +1130,44 @@
    "3": "Pawns",
    "7": "Pond life"
   },
-  "teams": null
+  "teams": {
+   "a": {
+    "name": "Bibs",
+    "players": [
+     "lewis",
+     "jp",
+     "callum",
+     "sav",
+     "joe",
+     "rich",
+     "sean",
+     "lami",
+     "aidan",
+     "chee",
+     "ben-y"
+    ]
+   },
+   "b": {
+    "name": "Skins",
+    "players": [
+     "kieran-c",
+     "kieran",
+     "robbo",
+     "leigh",
+     "elijah",
+     "scott-a",
+     "ben-h",
+     "adam",
+     "ryan",
+     "chris-p",
+     "leon"
+    ]
+   }
+  },
+  "keepers": [
+   "lewis",
+   "robbo"
+  ]
  },
  "awards": {
   "source": "Mostly worked out from the whole group chat since Dec 2023, as a share of each person's messages. A couple were settled by committee decree.",
