@@ -1087,88 +1087,76 @@
     "winner": "a"
    },
    "motm": "dave"
+  },
+  {
+   "date": "2026-12-17",
+   "status": "played",
+   "attendees": [
+    "adam",
+    "aidan",
+    "ben-h",
+    "ben-y",
+    "callum",
+    "chee",
+    "chris-p",
+    "elijah",
+    "joe",
+    "jp",
+    "kieran",
+    "kieran-c",
+    "lami",
+    "leigh",
+    "leon",
+    "lewis",
+    "rich",
+    "robbo",
+    "ryan",
+    "sav",
+    "scott-a",
+    "sean"
+   ],
+   "teams": {
+    "a": {
+     "name": "Bibs",
+     "players": [
+      "lewis",
+      "jp",
+      "callum",
+      "sav",
+      "joe",
+      "rich",
+      "sean",
+      "lami",
+      "aidan",
+      "chee",
+      "ben-y"
+     ]
+    },
+    "b": {
+     "name": "Skins",
+     "players": [
+      "kieran-c",
+      "kieran",
+      "robbo",
+      "leigh",
+      "elijah",
+      "scott-a",
+      "ben-h",
+      "adam",
+      "ryan",
+      "chris-p",
+      "leon"
+     ]
+    }
+   },
+   "result": {
+    "winner": "b"
+   },
+   "motm": "robbo",
+   "note": "11-a-side"
   }
  ],
- "upcoming": {
-  "date": "2026-12-17",
-  "note": "11-a-side",
-  "squad": [
-   "lewis",
-   "jp",
-   "callum",
-   "sav",
-   "joe",
-   "rich",
-   "sean",
-   "lami",
-   "aidan",
-   "chee",
-   "ben-y",
-   "kieran-c",
-   "kieran",
-   "robbo",
-   "leigh",
-   "elijah",
-   "scott-a",
-   "ben-h",
-   "adam",
-   "ryan",
-   "chris-p",
-   "leon"
-  ],
-  "tiers": {
-   "kieran": 1,
-   "sav": 1,
-   "adam": 2,
-   "chee": 2,
-   "scott-a": 7,
-   "rich": 7
-  },
-  "tier_names": {
-   "1": "Grandmasters",
-   "2": "Bishops",
-   "3": "Pawns",
-   "7": "Pond life"
-  },
-  "teams": {
-   "a": {
-    "name": "Bibs",
-    "players": [
-     "lewis",
-     "jp",
-     "callum",
-     "sav",
-     "joe",
-     "rich",
-     "sean",
-     "lami",
-     "aidan",
-     "chee",
-     "ben-y"
-    ]
-   },
-   "b": {
-    "name": "Skins",
-    "players": [
-     "kieran-c",
-     "kieran",
-     "robbo",
-     "leigh",
-     "elijah",
-     "scott-a",
-     "ben-h",
-     "adam",
-     "ryan",
-     "chris-p",
-     "leon"
-    ]
-   }
-  },
-  "keepers": [
-   "lewis",
-   "robbo"
-  ]
- },
+ "upcoming": null,
  "awards": {
   "source": "Mostly worked out from the whole group chat since Dec 2023, as a share of each person's messages. A couple were settled by committee decree.",
   "list": [
